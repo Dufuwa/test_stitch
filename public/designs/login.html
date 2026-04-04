@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed": "#324054",
+              "surface-container-high": "#e1e9ee",
+              "surface-container": "#e8eff3",
+              "surface-container-highest": "#d9e4ea",
+              "tertiary-container": "#dcddfe",
+              "surface-bright": "#f7f9fb",
+              "error": "#9f403d",
+              "on-secondary-fixed": "#3d3f44",
+              "secondary-container": "#e1e2e9",
+              "primary": "#515f74",
+              "on-secondary-container": "#4f5257",
+              "background": "#f7f9fb",
+              "surface": "#f7f9fb",
+              "on-primary-container": "#455367",
+              "secondary-fixed": "#e1e2e9",
+              "surface-variant": "#d9e4ea",
+              "outline": "#717c82",
+              "inverse-on-surface": "#9a9d9f",
+              "primary-dim": "#455368",
+              "error-container": "#fe8983",
+              "secondary-dim": "#515358",
+              "secondary": "#5d5f64",
+              "on-tertiary-container": "#4c4e69",
+              "on-secondary": "#f8f8ff",
+              "error-dim": "#4e0309",
+              "on-error-container": "#752121",
+              "on-secondary-fixed-variant": "#595b61",
+              "on-error": "#fff7f6",
+              "tertiary-dim": "#4f516c",
+              "tertiary": "#5b5d78",
+              "on-primary-fixed-variant": "#4e5c71",
+              "surface-tint": "#515f74",
+              "surface-dim": "#cfdce3",
+              "primary-container": "#d5e3fd",
+              "tertiary-fixed-dim": "#cecfef",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#d3d4da",
+              "on-tertiary-fixed-variant": "#565873",
+              "on-background": "#2a3439",
+              "outline-variant": "#a9b4b9",
+              "on-tertiary": "#fbf8ff",
+              "inverse-primary": "#d5e3fd",
+              "on-tertiary-fixed": "#393c55",
+              "on-surface-variant": "#566166",
+              "on-surface": "#2a3439",
+              "on-primary": "#f6f7ff",
+              "primary-fixed": "#d5e3fd",
+              "inverse-surface": "#0b0f10",
+              "surface-container-low": "#f0f4f7",
+              "primary-fixed-dim": "#c7d5ee",
+              "tertiary-fixed": "#dcddfe"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .airy-shadow {
+        box-shadow: 0 20px 40px rgba(42, 52, 57, 0.04);
+      }
+      .ghost-border {
+        border: 1px solid rgba(169, 180, 185, 0.2);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar as per Shared Components but simplified for Auth Context -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-center px-8 h-24 bg-slate-50/70 backdrop-blur-xl">
+<div class="flex items-center justify-between w-full max-w-7xl">
+<!-- Leading spacing to keep logo centered -->
+<div class="w-10"></div>
+<!-- Brand Logo: PURE -->
+<h1 class="text-xl font-light tracking-[0.5em] text-slate-800 uppercase">PURE</h1>
+<!-- Trailing Icon -->
+<button class="w-10 flex justify-end text-slate-600 hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+</header>
+<main class="min-h-screen flex flex-col items-center justify-center pt-24 pb-12 px-6">
+<!-- Auth Container -->
+<div class="w-full max-w-[420px] flex flex-col items-center">
+<!-- Header Text -->
+<div class="mb-12 text-center">
+<h2 class="text-3xl font-light tracking-tight text-on-background mb-3">Welcome to PURE</h2>
+<p class="text-on-surface-variant text-sm font-light tracking-wide">Enter your details to access the archive.</p>
+</div>
+<!-- Toggle Switch (Tabs) -->
+<div class="w-full flex justify-center mb-10">
+<div class="flex space-x-8">
+<button class="text-sm font-medium tracking-widest uppercase pb-2 border-b-2 border-primary text-on-surface">Log In</button>
+<button class="text-sm font-light tracking-widest uppercase pb-2 border-b-2 border-transparent text-outline hover:text-on-surface transition-colors">Create Account</button>
+</div>
+</div>
+<!-- Form -->
+<form class="w-full space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-[10px] font-medium tracking-[0.15em] uppercase text-outline-variant ml-1">Email Address</label>
+<input class="w-full px-5 py-4 bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant/50 text-sm" placeholder="name@domain.com" type="email"/>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-end px-1">
+<label class="block text-[10px] font-medium tracking-[0.15em] uppercase text-outline-variant">Password</label>
+</div>
+<div class="relative">
+<input class="w-full px-5 py-4 bg-surface-container-low border-none rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant/50 text-sm" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="w-full py-4 bg-primary text-on-primary rounded-lg font-medium tracking-widest uppercase text-xs hover:opacity-90 active:scale-[0.98] transition-all duration-300 airy-shadow mt-4" type="submit">
+                    Sign In
+                </button>
+</form>
+<!-- Forgot Password -->
+<div class="mt-6">
+<a class="text-[11px] font-light tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors border-b border-outline-variant/30 pb-0.5" href="#">Forgot your password?</a>
+</div>
+<!-- Divider -->
+<div class="w-full flex items-center my-10 space-x-4">
+<div class="h-[1px] flex-grow bg-outline-variant/20"></div>
+<span class="text-[10px] font-light tracking-widest uppercase text-outline-variant">or</span>
+<div class="h-[1px] flex-grow bg-outline-variant/20"></div>
+</div>
+<!-- Social Auth -->
+<button class="w-full flex items-center justify-center space-x-3 py-4 bg-transparent ghost-border rounded-lg hover:bg-surface-container-low transition-all duration-300">
+<svg fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 12-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="text-xs font-light tracking-widest uppercase text-on-background">Continue with Google</span>
+</button>
+</div>
+</main>
+<!-- Aesthetic Decorative Element -->
+<div class="fixed bottom-0 left-0 w-full h-[353px] pointer-events-none -z-10 opacity-40">
+<div class="absolute bottom-0 left-0 w-full h-full bg-gradient-to-t from-surface-container-high to-transparent"></div>
+</div>
+<!-- Lookbook Overlap Detail (Bottom Right) -->
+<div class="hidden lg:block fixed bottom-12 right-12 w-48 aspect-[3/4] bg-surface-variant overflow-hidden airy-shadow">
+<img alt="high-end minimalist fashion piece detail" class="w-full h-full object-cover opacity-80" data-alt="close-up of a high-end minimalist white linen fabric texture with soft natural lighting and elegant draping" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAylQmhThB0rhovFBuUbCkH1f0ixvTZ-jmYGOBZBkYhcPqg4gczGIjOOSnLGqop1r-Axot-WRHXHIanJfoVrJpOVF6yFi_k93hiiy6T0-uorrvLmD_hC0m52cND8SHS_0IPQODajahw5mgW2HSXAwPyF_018Q1_MHS-jeRxE_q1f_yJo0QCsaHYnEv179a_1MeT-Es1AuAuc6mlKM_3pUOdLZlRlbJ0OQhc77haAWq_YWyXS1UHEHFfbsSA3sT_EVYJbVeplAtz3m4"/>
+<div class="absolute inset-0 flex items-end p-4">
+<span class="text-[9px] tracking-[0.3em] uppercase text-on-surface-variant font-light">The Pure Archive</span>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#a9b4b9",
+              "on-secondary-fixed": "#3d3f44",
+              "surface": "#f7f9fb",
+              "on-tertiary": "#fbf8ff",
+              "primary-fixed": "#d5e3fd",
+              "primary-dim": "#455368",
+              "tertiary-fixed-dim": "#cecfef",
+              "secondary-container": "#e1e2e9",
+              "surface-container-low": "#f0f4f7",
+              "surface-container-highest": "#d9e4ea",
+              "on-primary-fixed-variant": "#4e5c71",
+              "tertiary-container": "#dcddfe",
+              "on-error": "#fff7f6",
+              "tertiary-fixed": "#dcddfe",
+              "primary-fixed-dim": "#c7d5ee",
+              "error-dim": "#4e0309",
+              "inverse-surface": "#0b0f10",
+              "on-tertiary-fixed-variant": "#565873",
+              "on-secondary-container": "#4f5257",
+              "on-surface-variant": "#566166",
+              "inverse-primary": "#d5e3fd",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#4c4e69",
+              "on-primary-container": "#455367",
+              "inverse-on-surface": "#9a9d9f",
+              "tertiary-dim": "#4f516c",
+              "surface-container-high": "#e1e9ee",
+              "error-container": "#fe8983",
+              "surface-variant": "#d9e4ea",
+              "on-background": "#2a3439",
+              "tertiary": "#5b5d78",
+              "on-primary": "#f6f7ff",
+              "secondary": "#5d5f64",
+              "on-primary-fixed": "#324054",
+              "secondary-fixed-dim": "#d3d4da",
+              "on-tertiary-fixed": "#393c55",
+              "error": "#9f403d",
+              "outline": "#717c82",
+              "background": "#f7f9fb",
+              "on-surface": "#2a3439",
+              "surface-bright": "#f7f9fb",
+              "on-secondary": "#f8f8ff",
+              "on-error-container": "#752121",
+              "primary": "#515f74",
+              "surface-container": "#e8eff3",
+              "secondary-fixed": "#e1e2e9",
+              "surface-dim": "#cfdce3",
+              "secondary-dim": "#515358",
+              "primary-container": "#d5e3fd",
+              "surface-tint": "#515f74",
+              "on-secondary-fixed-variant": "#595b61"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 backdrop-blur-xl dark:bg-slate-900/70">
+<div class="flex items-center justify-between px-8 py-6 w-full">
+<button class="text-slate-600 dark:text-slate-300 active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-light tracking-[0.3em] text-slate-900 dark:text-slate-50">PURE</h1>
+<button class="text-slate-600 dark:text-slate-300 active:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Search Input Section -->
+<section class="px-6 mb-12">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/60" data-icon="search">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-low border-none rounded-xl focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary/30 text-on-surface font-body transition-all duration-300" placeholder="Search our archive..." type="text" value="Linen"/>
+</div>
+<div class="mt-10 mb-2">
+<p class="text-[10px] uppercase tracking-widest text-outline mb-1 font-label">Search Results</p>
+<h2 class="text-2xl font-light text-on-background tracking-tight">8 results found for <span class="italic">'Linen'</span></h2>
+</div>
+</section>
+<!-- Filter & Sort Bar -->
+<section class="px-6 mb-8 flex gap-3 overflow-x-auto hide-scrollbar">
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-highest/50 rounded-lg text-on-surface-variant text-xs font-medium tracking-wide active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="tune">tune</span>
+                Filter
+            </button>
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-highest/50 rounded-lg text-on-surface-variant text-xs font-medium tracking-wide active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="swap_vert">swap_vert</span>
+                Sort By
+            </button>
+<div class="flex-shrink-0 w-4"></div>
+</section>
+<!-- Product Grid -->
+<section class="px-6 grid grid-cols-2 gap-x-4 gap-y-12">
+<!-- Product 1 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Model wearing a cream colored linen slub t-shirt in minimalist sunlit studio with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpuiZ3qFCz_vMA5OtqqXb6BdkAPGDCL-alzIM6hcATzu3GhEwwz32JZmttwFtNHIrDIm7Yg4nWburXsd4urEeDyuZ3NtqBMu-qASa10QsbThqObSe5E56Df_3tGoK-v_6I0EJGyq8-BUvUzQGOi3jVdfzu_xIFIqhEkyLuT4O9Uh52ADy8vBK9i3zmdg3hvTtcO0rarWMyFLvdW7qhD2KZM5cnKdT7m5Xh_ZNQOpP7n28z_BmSXTKA-knBeGkXldTm633UQZhaDAU"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Linen Slub Tee</h3>
+<p class="text-xs text-on-surface-variant mt-1">45.00 USD</p>
+</div>
+<!-- Product 2 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Hanging pair of wide leg beige linen trousers against a clean white textured wall in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY2VbnT9IXYoEJJSAqMsJmgyBERRZ3p3BSS75pQCALi4K2RU3J5fQCEXsomO5AjY54aze5n1hMmqtEW2ZAS7_SZmftvlw_GI8MNAqfMUbIZpwRO4VmUNEf4Wn5P3_fGoXZw3Bx-78y44HU6ygfpWA11-2bn7C8WO1cgQHoWrovvY31E3csKfgQ9KBIT_cmkqTJK5NuXbzDV4V4-o5qAHPB656qCRyvqqUjTFfytijlhqtTw24BQScuQ2uiey8p8O7_5fuXLZ3tWNA"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Summer Linen Trouser</h3>
+<p class="text-xs text-on-surface-variant mt-1">110.00 USD</p>
+</div>
+<!-- Product 3 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Folded minimalist white linen button down shirt on a light oak wood surface with subtle shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Xrg36Tm2kGBMKFE8OGppcdQ3SJhkQCYn1PxUc3irc39xfmz8mZdWyDafc4ZG-rHccvrkOKVYejO4kTmlMmkGb005Zov_7r4waiBcZQyGQoRsLaBG6HbAwgmv0St_Z8z5VyJ9fZmPengRoVfavexSMaWoa4JlRvsQeNvGvbZGE8f9huL2FW2UEjG4Tm-wTQ6kXcop3ipug2MnlvcX0JDdEj4f4uFpD1ISfbVZg4JRxJecROmycyNWNCgh42LbCGuBiuaHZ11fzqE"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Essential Linen Shirt</h3>
+<p class="text-xs text-on-surface-variant mt-1">85.00 USD</p>
+</div>
+<!-- Product 4 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Woman walking away in a long charcoal grey linen dress in an airy minimalist gallery space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8e3q87XmvOQWE5iRdi9_Qq9Ny6R4Y2LvQaces3lgTUgPg97SGmuzvHfmo_rpj_x0hdwKqh4B8Xg5d54mRuMzvE6ChK9Vhfh4wHtNrsQA9bfg5oP33fDcEmjAMVywAW4W2ygXP3c5J6RXYy-0EsVAuruT23Y5qmMzHQR7oNeQwmpJGTOC9GfzP0AOi04c695k_OH165V3xWerr3KxJrfHLkBbEz4oQjOxdWkDEp7R2uAbOLPPVvfoFTe-cKlUUn7AiQOLeNDjp4sA"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Archive Maxi Dress</h3>
+<p class="text-xs text-on-surface-variant mt-1">145.00 USD</p>
+</div>
+<!-- Product 5 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Close up detail of textured oatmeal linen fabric with soft architectural draping and clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJkkMix74ni0OAuE6UwJr_v-KZLAlSzBMuaWHZvFVP5PQcLHeGpussu_cNwuRANfR_5sAoo2t5yu3AvAwM1XKsj8ku0xMdLCDJCPEm0bpILmOel4ZONh2vs9bdEDqnbzAWDNu3kd5hpCHT86lNrMUle84Wa6I6SAtBTDTG2PzqRI4Nd9VvW3LW7BLWCb6Y0GNmsBk1WerDfr1Py4XOiDYF12C5eaN118b2weJq-RACJvCfKmEtXQEKDKvwYONxuFLG2yCRrCanPjA"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Linen Wrap Skirt</h3>
+<p class="text-xs text-on-surface-variant mt-1">92.00 USD</p>
+</div>
+<!-- Product 6 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Man wearing a relaxed fit black linen blazer over a white tee in a high-key bright minimalist setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgBq4WGH06fesGZasxOie8GAY7HJsUBCME_BmGZqAlscCkHG-SYJseRimcn0KrShD7qMGCn881HTT5pejL8xS0GmC9Y27t0-cNmLaMVAO2P0LrUrT1U8BdG7q9uCSrg5QPdC8agAdc7sFrfx9LBD7xT_mvq1jsL-WQSTmev8t_DHPUwwCKWeFm2erfMEQvqmonzCBwcEw4RspipNuShmZReP9N7mgAZoLhHEPHh2Sa3FlhPuDckxk3QroCOk9txC7U-DrJfXm_chQ"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Relaxed Linen Blazer</h3>
+<p class="text-xs text-on-surface-variant mt-1">180.00 USD</p>
+</div>
+<!-- Product 7 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Lightweight olive green linen shorts laid flat on a neutral background with organic leaf shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbM9i7s290_x5B_9tzr9ptwa7oHxVfKh83AbF6aZHtLB5Ii53YOhCWywjy515bE4g0AIILLI6p00Fjoc1XKpUT-LErzwOKYJEvbVmJgPTolNWep-CHvnUWwxZVUBBFuL9REsz5JLUJqKlo6LNnXUvU8tR1JhaLqmgJFgCSVyS9PdbWH2BGZHagpC1UOwYLPcWWRuBDmtucWaRdkhsHYbKOYvNRbW_WJm1U2bnAJ9JqUY8rEb2txPIqbCGJzzkjauJPlH4yFhVeT94"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Belted Linen Short</h3>
+<p class="text-xs text-on-surface-variant mt-1">68.00 USD</p>
+</div>
+<!-- Product 8 -->
+<div class="flex flex-col">
+<div class="aspect-[3/4] bg-surface-variant rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-700" data-alt="Portrait of a person in a simple white linen tank top against a soft focused industrial loft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfqxbyMdeBosuwLxgzJpuiHJcFEwGEb23jOuIxhM6hgwRMN9XKcq0ekvS7HhCBbYCV2lEdfSA5ixlwwskVK5FZqnYlqwA6HDzed9yMV8_pcyOMVPMOh1Ts5HZLwo1OfuxTGcfp-3IZwvBTFkO_Kvrf1Cb3R7WO7f-Ei3IC-A7jnv_KkYWPyMkNtL1YNC8sQbkRSGZ_XVVJ9HjYmCsY0FXMXIyAn8MfmgfNmzgooS9uaxmCbX4CMRokDi1zzBNo4sGjt9hEqR9PHjg"/>
+</div>
+<h3 class="text-sm font-medium text-on-background tracking-tight">Layering Linen Tank</h3>
+<p class="text-xs text-on-surface-variant mt-1">38.00 USD</p>
+</div>
+</section>
+<!-- Suggestions -->
+<section class="mt-24 px-10 py-20 bg-surface-container-low/30 text-center">
+<h4 class="text-sm font-medium text-on-background mb-6 tracking-tight">Didn't find what you were looking for?</h4>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="text-[11px] uppercase tracking-widest text-on-surface border-b border-on-surface/20 pb-1 hover:border-on-surface transition-colors duration-300" href="#">Try 'Essentials'</a>
+<a class="text-[11px] uppercase tracking-widest text-on-surface border-b border-on-surface/20 pb-1 hover:border-on-surface transition-colors duration-300" href="#">New Arrivals</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-slate-100 dark:bg-slate-800/50">
+<div class="flex flex-col items-center gap-8 px-10">
+<div class="text-lg font-light tracking-widest text-slate-400">PURE ARCHIVE</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-inter text-[11px] tracking-widest uppercase text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Collection</a>
+<a class="font-inter text-[11px] tracking-widest uppercase text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Sustainability</a>
+<a class="font-inter text-[11px] tracking-widest uppercase text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Privacy</a>
+<a class="font-inter text-[11px] tracking-widest uppercase text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-6 mt-4">
+<a class="text-slate-400 hover:text-slate-900 transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</a>
+<a class="text-slate-400 hover:text-slate-900 transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
+</a>
+</div>
+<p class="font-inter text-[11px] tracking-widest uppercase text-slate-500 dark:text-slate-400 text-center leading-loose">
+                © 2024 PURE ARCHIVE. ALL RIGHTS RESERVED.
+            </p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-slate-50/80 backdrop-blur-lg dark:bg-slate-900/80 shadow-[0_-10px_30px_rgba(0,0,0,0.03)]">
+<div class="flex justify-around items-center h-16 px-6 pb-safe">
+<button class="text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform tap-highlight-transparent">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</button>
+<button class="text-slate-900 dark:text-white scale-110 hover:scale-110 transition-transform tap-highlight-transparent">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform tap-highlight-transparent">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+</button>
+<button class="text-slate-400 dark:text-slate-500 hover:scale-110 transition-transform tap-highlight-transparent">
+<span class="material-symbols-outlined" data-icon="person_outline">person_outline</span>
+</button>
+</div>
+</nav>
+</body></html>

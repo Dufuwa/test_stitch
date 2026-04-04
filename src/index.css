@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* PURE Design System - The Ethereal Archive */
+  --color-background: #f7f9fb;
+  --color-surface: #f7f9fb;
+  --color-surface-bright: #f7f9fb;
+  --color-surface-dim: #cfdce3;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f7;
+  --color-surface-container: #e8eff3;
+  --color-surface-container-high: #e1e9ee;
+  --color-surface-container-highest: #d9e4ea;
+  --color-surface-variant: #d9e4ea;
+  --color-surface-tint: #515f74;
+
+  --color-primary: #515f74;
+  --color-primary-dim: #455368;
+  --color-primary-container: #d5e3fd;
+  --color-on-primary: #f6f7ff;
+  --color-on-primary-container: #455367;
+
+  --color-secondary: #5d5f64;
+  --color-secondary-container: #e1e2e9;
+  --color-on-secondary: #f8f8ff;
+
+  --color-tertiary: #5b5d78;
+  --color-tertiary-container: #dcddfe;
+  --color-on-tertiary: #fbf8ff;
+
+  --color-on-surface: #2a3439;
+  --color-on-surface-variant: #566166;
+  --color-on-background: #2a3439;
+
+  --color-outline: #717c82;
+  --color-outline-variant: #a9b4b9;
+
+  --color-error: #9f403d;
+  --color-error-container: #fe8983;
+  --color-on-error: #fff7f6;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-family: 'Inter', sans-serif; }
+  body {
+    background-color: #f7f9fb;
+    color: #2a3439;
+  }
+  a { color: inherit; text-decoration: none; }
+  #root { min-height: 100vh; }
+}

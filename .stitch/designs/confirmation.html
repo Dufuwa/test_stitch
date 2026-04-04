@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Confirmed | PURE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#4f5257",
+              "error-container": "#fe8983",
+              "tertiary-container": "#dcddfe",
+              "tertiary-dim": "#4f516c",
+              "on-secondary": "#f8f8ff",
+              "primary": "#515f74",
+              "surface-dim": "#cfdce3",
+              "on-background": "#2a3439",
+              "surface-container-high": "#e1e9ee",
+              "surface-container-low": "#f0f4f7",
+              "on-primary-fixed-variant": "#4e5c71",
+              "primary-fixed": "#d5e3fd",
+              "secondary-container": "#e1e2e9",
+              "inverse-surface": "#0b0f10",
+              "surface-bright": "#f7f9fb",
+              "surface": "#f7f9fb",
+              "on-primary-container": "#455367",
+              "on-tertiary-container": "#4c4e69",
+              "on-secondary-fixed": "#3d3f44",
+              "secondary-fixed-dim": "#d3d4da",
+              "on-error-container": "#752121",
+              "on-primary": "#f6f7ff",
+              "outline-variant": "#a9b4b9",
+              "tertiary-fixed-dim": "#cecfef",
+              "primary-dim": "#455368",
+              "error-dim": "#4e0309",
+              "on-secondary-fixed-variant": "#595b61",
+              "on-primary-fixed": "#324054",
+              "surface-tint": "#515f74",
+              "error": "#9f403d",
+              "background": "#f7f9fb",
+              "primary-fixed-dim": "#c7d5ee",
+              "on-surface": "#2a3439",
+              "inverse-on-surface": "#9a9d9f",
+              "outline": "#717c82",
+              "on-surface-variant": "#566166",
+              "inverse-primary": "#d5e3fd",
+              "tertiary": "#5b5d78",
+              "surface-container-highest": "#d9e4ea",
+              "on-tertiary-fixed": "#393c55",
+              "primary-container": "#d5e3fd",
+              "secondary": "#5d5f64",
+              "on-error": "#fff7f6",
+              "surface-variant": "#d9e4ea",
+              "on-tertiary": "#fbf8ff",
+              "tertiary-fixed": "#dcddfe",
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#e8eff3",
+              "secondary-dim": "#515358",
+              "on-tertiary-fixed-variant": "#565873",
+              "secondary-fixed": "#e1e2e9"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f7f9fb]/70 backdrop-blur-xl flex items-center justify-between px-8 py-6">
+<div class="flex items-center">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-300 text-[#515f74]">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 text-2xl font-light tracking-[0.2em] text-[#2a3439]">
+            PURE
+        </div>
+<div class="w-6"><!-- Spacer for alignment --></div>
+</nav>
+<!-- Main Content -->
+<main class="min-h-screen flex flex-col items-center justify-center pt-24 pb-16 px-6">
+<div class="w-full max-w-xl flex flex-col items-center">
+<!-- Success Icon & Message -->
+<section class="text-center mb-16">
+<div class="mb-10 inline-flex items-center justify-center w-20 h-20 rounded-full bg-surface-container-lowest shadow-[0_20px_40px_rgba(42,52,57,0.06)]">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'wght' 200;">check</span>
+</div>
+<h1 class="text-[3.5rem] font-light leading-tight tracking-tight text-on-background mb-6">
+                    Thank you for your order.
+                </h1>
+<p class="text-body-md text-on-surface-variant max-w-sm mx-auto leading-relaxed">
+                    Order #PURE-9283 confirmed. A receipt has been sent to your email.
+                </p>
+</section>
+<!-- Order Summary Section -->
+<section class="w-full bg-surface-container-low p-12 rounded-lg mb-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-center md:text-left">
+<span class="text-[11px] uppercase tracking-widest text-outline mb-2 block">Total Amount</span>
+<p class="text-2xl font-light tracking-tight text-on-surface">$132.00</p>
+</div>
+<div class="hidden md:block w-px h-12 bg-outline-variant/20"></div>
+<div class="text-center md:text-left">
+<span class="text-[11px] uppercase tracking-widest text-outline mb-2 block">Estimated Delivery</span>
+<p class="text-2xl font-light tracking-tight text-on-surface">April 5 - April 10</p>
+</div>
+</section>
+<!-- Product Visual Teaser (Asymmetric Editorial Style) -->
+<div class="relative w-full h-[300px] mb-16 overflow-hidden rounded-lg group">
+<img alt="Minimalist high-fashion garment" class="w-full h-full object-cover grayscale opacity-80 transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a high-quality textured minimalist linen garment on a simple wooden hanger against a soft gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxwTzB2BbHoHBSsCN5hKvP3v1GlRI60-aecw7EheQYevWY2gbFGof2nYOhaHKdkge-nRTs9c-VDyAYThCAeE8RIk4J5cpiFtyZN2DNHOmVNW2vsXasSQNDGUKQmcRtWkWV6IToQqpwK-1tiZH_3QFIW3yyWIEUyR7IMxy8x97ZK1y_4v1gxP63hCirex1FibuVI1WeMOcDRD7ht7O_cM8cOkxWUT9hPNt3L98KNjzytStbzLASQ7XRGdFXBLamDoLY5lOjB_wCZsQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/40 to-transparent"></div>
+</div>
+<!-- Call to Actions -->
+<div class="w-full flex flex-col items-center gap-8">
+<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-medium tracking-wide hover:bg-primary-dim transition-all duration-300 active:scale-[0.98]">
+                    Back to Home
+                </button>
+<a class="text-on-surface text-[13px] tracking-widest uppercase relative group" href="#">
+                    Explore New Arrivals
+                    <span class="absolute -bottom-1 left-0 w-full h-px bg-on-surface transition-transform duration-300 origin-left"></span>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-16 px-8 bg-[#f0f4f7] flex flex-col items-center gap-8">
+<div class="flex gap-10">
+<a class="text-[11px] uppercase tracking-widest font-['Inter'] text-[#2a3439]/50 hover:text-[#2a3439] transition-colors duration-300" href="#">Support</a>
+<a class="text-[11px] uppercase tracking-widest font-['Inter'] text-[#2a3439]/50 hover:text-[#2a3439] transition-colors duration-300" href="#">Privacy</a>
+<a class="text-[11px] uppercase tracking-widest font-['Inter'] text-[#2a3439]/50 hover:text-[#2a3439] transition-colors duration-300" href="#">Shipping</a>
+<a class="text-[11px] uppercase tracking-widest font-['Inter'] text-[#2a3439]/50 hover:text-[#2a3439] transition-colors duration-300" href="#">Archive</a>
+</div>
+<div class="flex gap-6 mb-4">
+<span class="material-symbols-outlined text-[#515f74] hover:opacity-70 cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-[#515f74] hover:opacity-70 cursor-pointer" data-icon="brand_awareness">brand_awareness</span>
+</div>
+<p class="text-[11px] uppercase tracking-widest font-['Inter'] text-[#515f74]">
+            © 2024 PURE. THE ETHEREAL ARCHIVE.
+        </p>
+</footer>
+</body></html>

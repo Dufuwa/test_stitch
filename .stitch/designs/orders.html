@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PURE Archive | Order History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error-container": "#fe8983",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-high": "#e1e9ee",
+                        "surface-tint": "#515f74",
+                        "on-secondary-container": "#4f5257",
+                        "error-dim": "#4e0309",
+                        "inverse-on-surface": "#9a9d9f",
+                        "on-secondary-fixed": "#3d3f44",
+                        "surface-container-highest": "#d9e4ea",
+                        "on-tertiary": "#fbf8ff",
+                        "on-surface-variant": "#566166",
+                        "on-error": "#fff7f6",
+                        "tertiary-fixed": "#dcddfe",
+                        "surface-variant": "#d9e4ea",
+                        "secondary": "#5d5f64",
+                        "primary-container": "#d5e3fd",
+                        "on-surface": "#2a3439",
+                        "on-primary": "#f6f7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#cecfef",
+                        "tertiary-dim": "#4f516c",
+                        "on-secondary-fixed-variant": "#595b61",
+                        "surface-dim": "#cfdce3",
+                        "on-primary-fixed": "#324054",
+                        "on-secondary": "#f8f8ff",
+                        "tertiary-container": "#dcddfe",
+                        "outline": "#717c82",
+                        "on-primary-fixed-variant": "#4e5c71",
+                        "surface-container-low": "#f0f4f7",
+                        "secondary-fixed-dim": "#d3d4da",
+                        "primary-dim": "#455368",
+                        "outline-variant": "#a9b4b9",
+                        "on-tertiary-fixed-variant": "#565873",
+                        "on-error-container": "#752121",
+                        "surface-container": "#e8eff3",
+                        "secondary-container": "#e1e2e9",
+                        "primary-fixed": "#d5e3fd",
+                        "secondary-dim": "#515358",
+                        "secondary-fixed": "#e1e2e9",
+                        "primary": "#515f74",
+                        "on-tertiary-fixed": "#393c55",
+                        "inverse-primary": "#d5e3fd",
+                        "surface": "#f7f9fb",
+                        "inverse-surface": "#0b0f10",
+                        "primary-fixed-dim": "#c7d5ee",
+                        "background": "#f7f9fb",
+                        "tertiary": "#5b5d78",
+                        "error": "#9f403d",
+                        "on-background": "#2a3439",
+                        "on-tertiary-container": "#4c4e69",
+                        "on-primary-container": "#455367"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f9fb]/70 dark:bg-[#2a3439]/70 backdrop-blur-md shadow-[0_20px_40px_rgba(42,52,57,0.06)]">
+<div class="flex justify-between items-center px-8 h-20 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-6">
+<button class="text-[#515f74] dark:text-[#f6f7ff] hover:opacity-70 transition-opacity active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<nav class="hidden md:flex gap-8 items-center font-inter tracking-wider uppercase text-[10px]">
+<a class="text-[#2a3439]/60 hover:opacity-70 transition-opacity" href="#">Collections</a>
+<a class="text-[#2a3439]/60 hover:opacity-70 transition-opacity" href="#">Archive</a>
+<a class="text-[#2a3439]/60 hover:opacity-70 transition-opacity" href="#">Sustainability</a>
+</nav>
+</div>
+<div class="text-2xl font-light tracking-[0.3em] text-[#2a3439] dark:text-[#f7f9fb]">
+                PURE
+            </div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-4">
+<span class="text-[#515f74] font-bold text-[10px] tracking-widest uppercase">My Account</span>
+</div>
+<button class="text-[#515f74] dark:text-[#f6f7ff] hover:opacity-70 transition-opacity active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-40 pb-24 px-6 md:px-12 max-w-5xl mx-auto min-h-screen">
+<!-- Title Section -->
+<section class="text-center mb-20">
+<h1 class="text-[3.5rem] font-headline font-extrabold tracking-tight text-on-surface mb-4">Order History</h1>
+<p class="text-on-surface-variant text-sm font-light tracking-wide max-w-md mx-auto">
+                A curated archive of your past acquisitions and ongoing journeys with PURE.
+            </p>
+</section>
+<!-- Orders List -->
+<div class="space-y-8">
+<!-- Order Card 1: In Transit -->
+<div class="bg-surface-container-low p-8 md:p-10 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-8 transition-all hover:bg-surface-container-high/50">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="w-24 h-32 bg-surface-variant rounded-lg overflow-hidden shrink-0">
+<img alt="Luxury wool coat" class="w-full h-full object-cover" data-alt="Close-up of a high-end minimalist charcoal grey wool coat showing fine fabric texture against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0_V05vyTtn5XiIsja75M0nQPwScJx6K66_J1iv2oQJOiZwCzONCqvoeVcRHOVcgSnoqq6XXhEW_5HXpwJUaXv8BBYpJ1Z93ojumQ9HYsH4Ng8Iol3buJhvFwOyN4NFU4NjyegtbLh4gLWwjfIKu_ny_Ei75W1bTjR5TU4IYVWyeuwj4-BKragBJJ9PBBogiv_0FrOzIaSULTx_6NFUNu081J6r40VrFcqY4aqg5S1ezPDSPSiQsEbD2MNdgECYSSxYinHm1iamfQ"/>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">#PURE-9283</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[9px] font-bold tracking-widest uppercase rounded-full">In Transit</span>
+</div>
+<h3 class="text-xl font-medium tracking-tight">Essentialist Wool Overcoat</h3>
+<div class="flex gap-6 text-[11px] text-on-surface-variant uppercase tracking-widest">
+<span>March 15, 2024</span>
+<span>$132.00</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-6">
+<a class="text-on-surface text-[11px] font-medium tracking-widest uppercase border-b border-on-surface/20 pb-1 hover:border-on-surface transition-all" href="#">View Details</a>
+<button class="px-8 py-3 bg-primary text-on-primary text-[10px] font-bold tracking-[0.15em] uppercase rounded-lg shadow-none active:scale-95 transition-transform">
+                        Track Order
+                    </button>
+</div>
+</div>
+<!-- Order Card 2: Delivered -->
+<div class="bg-surface-container-low p-8 md:p-10 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-8 transition-all hover:bg-surface-container-high/50">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="w-24 h-32 bg-surface-variant rounded-lg overflow-hidden shrink-0">
+<img alt="Leather boots" class="w-full h-full object-cover" data-alt="Minimalist handcrafted black leather boots positioned on a clean white stone surface with soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDovy3k3WO-at4fh4DDHIrHG85FxHi1GyU5-XlmVwQ8fAQhZVxDlSDK1fLf06SesbLef6JqhMjdsJ3GXQPsSGJxuaa3GIc3ohdYt85E2GVbkx_Z6oodLh15kk0NSVW0-YM1fVFxHOFoLUkI8uX5sfHLQ8BEiyFtNqRbC18DJTj5AeaO9Dc-vQyJ9cT8bTqfOg1YR9hu8CD7dDa8xt54Y84rsliGt4h3RQWibCATabZHcoef7z4C5g2z03mCn2VstUJGSC6Su21ollo"/>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">#PURE-8812</span>
+<span class="px-3 py-1 bg-on-surface-variant/10 text-on-surface-variant text-[9px] font-bold tracking-widest uppercase rounded-full">Delivered</span>
+</div>
+<h3 class="text-xl font-medium tracking-tight">Monolith Leather Chelsea</h3>
+<div class="flex gap-6 text-[11px] text-on-surface-variant uppercase tracking-widest">
+<span>February 28, 2024</span>
+<span>$210.00</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-6">
+<a class="text-on-surface text-[11px] font-medium tracking-widest uppercase border-b border-on-surface/20 pb-1 hover:border-on-surface transition-all" href="#">View Details</a>
+<button class="px-8 py-3 border border-outline-variant/30 text-on-surface text-[10px] font-bold tracking-[0.15em] uppercase rounded-lg hover:bg-on-surface hover:text-white transition-colors active:scale-95">
+                        Track Order
+                    </button>
+</div>
+</div>
+<!-- Order Card 3: Processing -->
+<div class="bg-surface-container-low p-8 md:p-10 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-8 transition-all hover:bg-surface-container-high/50">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="w-24 h-32 bg-surface-variant rounded-lg overflow-hidden shrink-0">
+<img alt="White cotton shirt" class="w-full h-full object-cover" data-alt="High-quality white organic cotton t-shirt neatly folded on a light gray marble surface with bright natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi1EnFHlfmgxE7eKuEF3nHHUyndmQpF28fUkTaQN2ZFaQz2uZY2tknTR7cN0oao8lQEu7acfPPcaelX4Ed9cMa-aHYVAM1thXPLi3pU1DyRxhEA7mKx8Z1kXWpXlBFV4hipU2XCZcqpjgncddkIzdGlCXAl4CFlyK4lqgTf5lCE4fEKpUGgbn8F9O-ZVfP7FCe7rubZzZ4wlwzOR5W_FA9FP9HWMCHnlSWL68Ju3JCiQPf7Tp8i9WhcHrpVID1UaEGCq6I-hLEnjE"/>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">#PURE-9401</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[9px] font-bold tracking-widest uppercase rounded-full">Processing</span>
+</div>
+<h3 class="text-xl font-medium tracking-tight">The Archival White Tee (3-Pack)</h3>
+<div class="flex gap-6 text-[11px] text-on-surface-variant uppercase tracking-widest">
+<span>March 21, 2024</span>
+<span>$85.00</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-6">
+<a class="text-on-surface text-[11px] font-medium tracking-widest uppercase border-b border-on-surface/20 pb-1 hover:border-on-surface transition-all" href="#">View Details</a>
+<button class="px-8 py-3 border border-outline-variant/30 text-on-surface text-[10px] font-bold tracking-[0.15em] uppercase rounded-lg hover:bg-on-surface hover:text-white transition-colors active:scale-95">
+                        Track Order
+                    </button>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-20 flex justify-center">
+<button class="text-on-surface-variant text-[11px] font-medium tracking-[0.3em] uppercase hover:text-on-surface transition-colors pb-1 border-b border-transparent hover:border-on-surface">
+                Load Archive History
+            </button>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full rounded-t-xl bg-[#ffffff]/80 dark:bg-[#2a3439]/80 backdrop-blur-lg shadow-[0_-10px_30px_rgba(42,52,57,0.04)] z-50">
+<div class="flex justify-around items-center h-20 px-6 pb-safe">
+<button class="flex items-center justify-center text-[#2a3439]/40 p-3 hover:bg-[#f0f4f7] dark:hover:bg-[#455368] rounded-lg transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</button>
+<button class="flex items-center justify-center text-[#2a3439]/40 p-3 hover:bg-[#f0f4f7] dark:hover:bg-[#455368] rounded-lg transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="flex items-center justify-center bg-[#f0f4f7] dark:bg-[#455368] text-[#515f74] dark:text-[#f6f7ff] rounded-lg p-3 active:scale-90 duration-200 shadow-sm">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+</button>
+<button class="flex items-center justify-center text-[#2a3439]/40 p-3 hover:bg-[#f0f4f7] dark:hover:bg-[#455368] rounded-lg transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-[#f0f4f7] dark:bg-[#1e262a] w-full py-16 px-8 mt-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-7xl mx-auto">
+<div class="space-y-8">
+<div class="text-lg font-light tracking-[0.2em] text-[#2a3439] dark:text-[#f7f9fb]">PURE ARCHIVE</div>
+<div class="flex flex-wrap gap-x-8 gap-y-4 font-inter text-[10px] tracking-widest uppercase">
+<a class="text-[#2a3439]/50 hover:text-[#2a3439] dark:hover:text-[#ffffff] transition-colors border-b border-[#515f74] pb-1" href="#">Journal</a>
+<a class="text-[#2a3439]/50 hover:text-[#2a3439] dark:hover:text-[#ffffff] transition-colors" href="#">Care Guide</a>
+<a class="text-[#2a3439]/50 hover:text-[#2a3439] dark:hover:text-[#ffffff] transition-colors" href="#">Shipping</a>
+<a class="text-[#2a3439]/50 hover:text-[#2a3439] dark:hover:text-[#ffffff] transition-colors" href="#">Sustainability</a>
+<a class="text-[#2a3439]/50 hover:text-[#2a3439] dark:hover:text-[#ffffff] transition-colors" href="#">Instagram</a>
+</div>
+</div>
+<div class="flex flex-col md:items-end justify-between space-y-8 md:space-y-0">
+<div class="text-[#515f74] dark:text-[#a9b4b9] font-inter text-[10px] tracking-widest uppercase">
+                    © 2024 PURE ARCHIVE. ALL RIGHTS RESERVED.
+                </div>
+<div class="text-[11px] text-[#2a3439]/40 font-light tracking-wide italic max-w-xs md:text-right">
+                    Consciously designed for those who appreciate the silence between the threads.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>

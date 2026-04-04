@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#595b61",
+              "primary-dim": "#455368",
+              "outline-variant": "#a9b4b9",
+              "on-tertiary": "#fbf8ff",
+              "surface-dim": "#cfdce3",
+              "inverse-surface": "#0b0f10",
+              "tertiary-container": "#dcddfe",
+              "on-primary": "#f6f7ff",
+              "primary-fixed": "#d5e3fd",
+              "tertiary-dim": "#4f516c",
+              "on-surface-variant": "#566166",
+              "tertiary": "#5b5d78",
+              "surface-variant": "#d9e4ea",
+              "on-primary-fixed": "#324054",
+              "surface-container-highest": "#d9e4ea",
+              "tertiary-fixed-dim": "#cecfef",
+              "primary": "#515f74",
+              "on-surface": "#2a3439",
+              "background": "#f7f9fb",
+              "on-tertiary-container": "#4c4e69",
+              "secondary-container": "#e1e2e9",
+              "surface-bright": "#f7f9fb",
+              "on-secondary-fixed": "#3d3f44",
+              "surface-container-high": "#e1e9ee",
+              "error-container": "#fe8983",
+              "surface-tint": "#515f74",
+              "on-secondary-container": "#4f5257",
+              "surface-container-lowest": "#ffffff",
+              "surface": "#f7f9fb",
+              "surface-container": "#e8eff3",
+              "on-background": "#2a3439",
+              "inverse-primary": "#d5e3fd",
+              "tertiary-fixed": "#dcddfe",
+              "on-secondary": "#f8f8ff",
+              "inverse-on-surface": "#9a9d9f",
+              "on-primary-fixed-variant": "#4e5c71",
+              "on-error": "#fff7f6",
+              "on-error-container": "#752121",
+              "primary-container": "#d5e3fd",
+              "outline": "#717c82",
+              "secondary-dim": "#515358",
+              "surface-container-low": "#f0f4f7",
+              "primary-fixed-dim": "#c7d5ee",
+              "on-tertiary-fixed-variant": "#565873",
+              "secondary-fixed": "#e1e2e9",
+              "on-tertiary-fixed": "#393c55",
+              "error-dim": "#4e0309",
+              "on-primary-container": "#455367",
+              "error": "#9f403d",
+              "secondary-fixed-dim": "#d3d4da",
+              "secondary": "#5d5f64"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300" data-icon="menu">menu</span>
+</div>
+<div class="text-xl font-bold tracking-[0.2em] text-slate-800 dark:text-slate-100 uppercase font-inter">
+            PURE
+        </div>
+<div class="flex items-center gap-4 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile/Desktop Filter Sidebar) -->
+<!-- Shown as a static layout component for this PLP design -->
+<aside class="hidden lg:flex h-full w-64 fixed left-0 top-0 pt-20 flex-col gap-2 p-6 bg-slate-50 dark:bg-slate-950 z-40 border-r border-slate-100 dark:border-slate-800">
+<div class="mb-6">
+<h2 class="text-lg font-bold text-slate-900 dark:text-slate-50 tracking-tight">Filters</h2>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white font-medium rounded-lg flex items-center gap-3 px-4 py-3 transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="text-sm tracking-wide">All Essentials</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 flex items-center gap-3 px-4 py-3 rounded-lg transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-sm tracking-wide">New Arrivals</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 flex items-center gap-3 px-4 py-3 rounded-lg transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+<span class="text-sm tracking-wide">Collections</span>
+</a>
+<a class="text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-900 flex items-center gap-3 px-4 py-3 rounded-lg transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="text-sm tracking-wide">Archive</span>
+</a>
+</nav>
+</aside>
+<main class="pt-24 pb-32 px-6 lg:ml-64 transition-all duration-300">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto mb-16 text-center">
+<h1 class="text-[3.5rem] font-headline font-extrabold tracking-tight text-on-background mb-4">
+                All Essentials
+            </h1>
+<p class="text-on-surface-variant font-body text-lg max-w-xl mx-auto">
+                Timeless garments for every day. Designed with precision and crafted for longevity.
+            </p>
+</section>
+<!-- Filter Bar -->
+<div class="max-w-7xl mx-auto flex justify-between items-center mb-12 py-4 sticky top-16 bg-surface/80 backdrop-blur-md z-30">
+<div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low rounded-lg cursor-pointer hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="tune">tune</span>
+<span class="text-sm font-medium">Filter &amp; Sort</span>
+</div>
+<div class="text-sm text-on-surface-variant font-label uppercase tracking-widest">
+                24 Products
+            </div>
+</div>
+<!-- Product Grid -->
+<section class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Minimalist T-shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a high-quality white cotton essential t-shirt on a clean pale blue background with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC338cTaDrqgp4bCrRlNB4pX9LkAxOOOP0PJ0EqJjeRLYorEsyC-bwnJ4iL5MMIRY4MQPDsH2t_CMGOb7w9H1fNKBBLhA8XEmxph12b7r_KV8hLpxhL5JWNkc6ptpjb-gZ-hV3xOEBBNqhjYjrH8uFcCOVKEfXRmsEnNAMLT40gpQL48cXlzL34ohEyp6ASs1GTmzE23M1i6MbuJOD1RkMD3f1VkDDxicl9GsRmn9EJogoIoXBPejpKY9Mwckf-FsYG_7fDNxnSoBc"/>
+<div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined bg-white/90 p-2 rounded-full text-slate-800 shadow-sm" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Essential Cotton Tee</h3>
+<p class="text-sm text-on-surface-variant">$35.00</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Tailored Shorts" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Symmetric top-down shot of minimalist slate gray tailored shorts on a light grey textured surface with clean shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBl9riIdgUyUf8pwRqEtkglZg1QV2Y6kAbJ1qZ8nDmJymookOBI4HBqVR2YJqC93tD-_xsy789LSgxj8QRHVxHowDBCfUOUjjnOOSucIaaBJtYvWTmvlDyWX-1gdR-9LmrhrvAffOzocSVO8Ef_lvrtGX2ylrrNlF61lcQaaZ20lptC122yrsF7BwugQYaYkmiRSWEbWufA7UAxMAnNHzgONiKjHTxnMp6WzVOzdi9wi1d4VyonHEGEN-9atUd9omtVNBRyWYfb2o"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Modern Chino Short</h3>
+<p class="text-sm text-on-surface-variant">$55.00</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Linen Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Editorial shot of a beige linen button-down shirt hanging on a wooden hanger against a clean white gallery wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrTt-7PsSZxKVTfqSSyWzJNM1Z-ET5VspXvCYTZoGIuEdSS88-farFD9H7FZMYa2xo-BXnAbqc9fRV7ec8C5VugdYiZs1nkskqCzHuW8o-8X_yzp_WewbvTWu5fCV0X_4SfGoHYzPBDmIKEJwn-ac5XOJg4i2l61wsHhubHFjsRcSN9rOamr4kG3csAELPMlQpaT_pJz5U16zM1j1zYcfaQVEv3KhAkOFYdbeLpCBsbw3ypSYh-6eJ-N_jENMmU8h-7r2L6ldqB7Y"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Signature Linen Shirt</h3>
+<p class="text-sm text-on-surface-variant">$85.00</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Crewneck Sweater" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A neatly folded ivory cashmere crewneck sweater on a minimalist marble table with soft afternoon shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIVe14zj7LADycuE8jtJtT5eAagFEzwox4C_b6mgl8JGSuI1k_cuKFoNTCxb6-2w6WMn7TnCs8m-a_jPNIrdOCQ0FPF6fv4XpRmJEZWB3VWRoukJcYBZfxMvqRlD111Yny2ulXbMX12IFN99lYZkt44cLfrhG7QyuSVCaY4iBLqHQSLd9qTxR0D_ClSPxS70bcoz6KULnw6v-z6F0_uCXGGLWMvRkdBDsDBMQdW6QY2nL6FTvmVbVH1Bz_bmKG3_bSmsiL3-7BB9w"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Cashmere Crewneck</h3>
+<p class="text-sm text-on-surface-variant">$145.00</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Indigo Denim" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Detailed view of high-quality raw indigo denim jeans folded on a dark oak wooden bench in a bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVCuhh1WBmSrslmezIBtOpaV9VP9e2SBVitFo7A-fPT_Jo1H8-RKYVNMApOJxcfE5VilqzP8fHVbvWNeDI7QZgXIPL2YaX3cqqncGTXCB1eMOGsUKa4IuBsyMuEJWosv84gvPbnxSWO7CVHSHatwcNDZBpafH8bsbYhpszGiJPAWFQf3TGRbK8SfkLU7w-bARfRbyecCoZc4RBHaeNLkmKC8tI9NjiveF2znWFO78ccIE6zH_6tt9pz4sKzzbl_3ERzIoZcyExSo8"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Raw Selvedge Denim</h3>
+<p class="text-sm text-on-surface-variant">$120.00</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Oversized Hoodie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Hanging charcoal gray heavyweight oversized hoodie in a minimalist concrete interior with dramatic top lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyQtS9jCjIaOsr-xHrN2PYlblgROQ4APNtVJdYHYaq8O_HB-IavpCl2EBDKoswAE-kF9LLA3HYIVoJZHVCwmXB3MMsEfY2Y4gJjQI95Mn-HGPDAiL5yXoB_aBjywDt215gRXAjDHPGI-x7W3E7_YpSMtmYOQGMMnU6ynKctbYcKRIJtu3Gve-RlbBhPCRz56naYqpZDtvi99McVQVVH2ghm90jn_6F3U_3uIjrXGuznvEy_cRIVaOdCnWiai5quP-IUVGVCVSqMS4"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Heavyweight Hoodie</h3>
+<p class="text-sm text-on-surface-variant">$95.00</p>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="Structured Blazer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A sharp black structured wool blazer draped over a designer chair in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUnAMLC0rJh1-Ji8_WmwcbX4zgxevLYer_j5dgWBRX8-PifW5GW6jLyPsXKExistE6QL1kZPGkKqb64FpV3awVWc1pnhXMSMQLYcaI10SrP_7JvJw6GO_k_nDvzY-__UoIgH3S6mldpLHTUwU_TQIO-b62waPWV5BUNYkndl5CtNx1QjJhUswhky3WFTXjKY6UBMH-iJNGuUITg6T60R4g0fV6TtADEYRCkEosQAn0SHV4chHpvpgcbPeZoDjgIuUvePpBiPuXeSM"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Structured Wool Blazer</h3>
+<p class="text-sm text-on-surface-variant">$280.00</p>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-[#F8FAFC] mb-4 relative">
+<img alt="White Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Perfectly pressed crisp white oxford shirt displayed on a minimalist chrome rail with soft ethereal lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi47UDAt1bpjwLgEo6HKdQLDTWsP8uNUBr-X8IklBVrz0PkvD35JL4VB-VYH92BYRcVEJX4xjWJ6ytkzE6vsYznlxjFd_aunAQWI76gBwTg33hzK1fsvtls5DEoa8EN9UFF_5JZKcdXqg2TpqDZvKlt9LRwzdZIgaP8s2vZX4mTYttFqLhSglJ5wl5pIZ-vD8SOtBGnJGBIWsvv00LVXTby5sjig8js99-cjLV1QQ41xJx-lB_EK0UbQ9vrnCEiL_L4F16ru6sUm0"/>
+</div>
+<div>
+<h3 class="text-sm font-medium text-on-surface mb-1">Oxford Button Down</h3>
+<p class="text-sm text-on-surface-variant">$75.00</p>
+</div>
+</div>
+</section>
+<!-- Pagination -->
+<nav class="max-w-7xl mx-auto flex justify-center items-center mt-24 gap-8">
+<span class="text-sm font-bold text-slate-900 border-b border-slate-900 pb-1 cursor-default">1</span>
+<span class="text-sm font-medium text-slate-400 hover:text-slate-900 cursor-pointer transition-colors pb-1">2</span>
+<span class="text-sm font-medium text-slate-400 hover:text-slate-900 cursor-pointer transition-colors pb-1">3</span>
+</nav>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg z-50 rounded-t-xl shadow-[0_-10px_30px_rgba(0,0,0,0.03)] border-t border-slate-100/50 dark:border-slate-800/50">
+<a class="flex flex-col items-center text-slate-900 dark:text-white pb-1 border-b-2 border-slate-800 dark:border-slate-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="storefront">storefront</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Shop</span>
+</a>
+<a class="flex flex-col items-center text-slate-400 dark:text-slate-500 hover:text-slate-700 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 transition-transform group-active:scale-90" data-icon="search">search</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Search</span>
+</a>
+<a class="flex flex-col items-center text-slate-400 dark:text-slate-500 hover:text-slate-700 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 transition-transform group-active:scale-90" data-icon="favorite">favorite</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Wishlist</span>
+</a>
+<a class="flex flex-col items-center text-slate-400 dark:text-slate-500 hover:text-slate-700 transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 transition-transform group-active:scale-90" data-icon="person">person</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Account</span>
+</a>
+</nav>
+</body></html>

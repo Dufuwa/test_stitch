@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-dim": "#4f516c",
+              "inverse-primary": "#d5e3fd",
+              "secondary-fixed-dim": "#d3d4da",
+              "on-background": "#2a3439",
+              "on-tertiary-container": "#4c4e69",
+              "surface-container": "#e8eff3",
+              "primary-fixed": "#d5e3fd",
+              "tertiary-fixed-dim": "#cecfef",
+              "surface-dim": "#cfdce3",
+              "secondary-fixed": "#e1e2e9",
+              "on-tertiary-fixed-variant": "#565873",
+              "outline-variant": "#a9b4b9",
+              "secondary-dim": "#515358",
+              "background": "#f7f9fb",
+              "primary-dim": "#455368",
+              "on-secondary-fixed": "#3d3f44",
+              "on-error": "#fff7f6",
+              "on-primary-container": "#455367",
+              "on-primary-fixed-variant": "#4e5c71",
+              "secondary": "#5d5f64",
+              "primary": "#515f74",
+              "tertiary-container": "#dcddfe",
+              "error-container": "#fe8983",
+              "inverse-on-surface": "#9a9d9f",
+              "on-surface": "#2a3439",
+              "surface-container-low": "#f0f4f7",
+              "on-secondary": "#f8f8ff",
+              "inverse-surface": "#0b0f10",
+              "error-dim": "#4e0309",
+              "tertiary": "#5b5d78",
+              "primary-container": "#d5e3fd",
+              "surface-bright": "#f7f9fb",
+              "secondary-container": "#e1e2e9",
+              "outline": "#717c82",
+              "on-secondary-fixed-variant": "#595b61",
+              "surface-container-highest": "#d9e4ea",
+              "on-secondary-container": "#4f5257",
+              "surface-variant": "#d9e4ea",
+              "primary-fixed-dim": "#c7d5ee",
+              "tertiary-fixed": "#dcddfe",
+              "surface": "#f7f9fb",
+              "on-tertiary-fixed": "#393c55",
+              "on-primary-fixed": "#324054",
+              "on-primary": "#f6f7ff",
+              "error": "#9f403d",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e1e9ee",
+              "on-tertiary": "#fbf8ff",
+              "surface-tint": "#515f74",
+              "on-error-container": "#752121",
+              "on-surface-variant": "#566166"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.5rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-editorial { line-height: 1.8; letter-spacing: -0.01em; }
+        .ghost-border { border: 1px solid rgba(169, 180, 185, 0.2); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f9fb]/70 dark:bg-[#2a3439]/70 backdrop-blur-xl">
+<nav class="flex items-center justify-between px-8 py-6 w-full max-w-[1440px] mx-auto">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#515f74] dark:text-[#f6f7ff] cursor-pointer hover:opacity-70 transition-opacity" data-icon="menu">menu</span>
+</div>
+<a class="text-2xl font-light tracking-[0.2em] text-[#2a3439] dark:text-[#f7f9fb] no-underline" href="/">PURE</a>
+<div class="flex items-center gap-8">
+<div class="hidden md:flex gap-8 text-[11px] font-medium tracking-widest uppercase text-[#2a3439]/50 dark:text-[#f7f9fb]/50">
+<a class="hover:opacity-70 transition-opacity" href="#">Collections</a>
+<a class="text-[#515f74] dark:text-[#f6f7ff] font-medium" href="#">About</a>
+<a class="hover:opacity-70 transition-opacity" href="#">Archives</a>
+</div>
+<span class="material-symbols-outlined text-[#515f74] dark:text-[#f6f7ff] cursor-pointer hover:opacity-70 transition-opacity" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[795px] w-full overflow-hidden flex items-center justify-center bg-surface-container-highest">
+<img alt="Minimalist fashion concept" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Minimalist neutral-toned high fashion garment hanging in an airy white room with soft natural morning light and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzej1eCpsnmIo4I1zIdKhFG4fjUHjAcYrxAWC0in7UToqhhaLZQPU_Ujpnywk-pxpF6lfgcWN54uCUQByZqXLS5OmudLIuXPf8V_HnOBg-95dJvWJLixedAWzHL0OgdMLRvFQL7DqjIP-2kd3R_QE3C0rNiOWsvWSxjKQ38KPU2mrNeisCEuzFxkXyOa8bEZsgnJxxWKGPo_gWfy0sLYl9IQ4IlAR6QTKUXDyxEg6h4PtSmUb7LZGC0XT1H4y46jQI-ojc1uYgADY"/>
+<div class="relative z-10 text-center px-6">
+<h1 class="text-5xl md:text-7xl font-light tracking-tighter text-on-surface mb-4">Minimalism. Modernized.</h1>
+<p class="text-[11px] font-medium tracking-[0.3em] uppercase opacity-60">The Ethereal Archive — Vol. 01</p>
+</div>
+</section>
+<!-- Brand Story -->
+<section class="py-32 px-8 max-w-5xl mx-auto">
+<div class="space-y-24">
+<h2 class="text-3xl md:text-5xl font-light text-center leading-[1.2] tracking-tight max-w-4xl mx-auto">
+                    Founded on the belief that clothing should be a quiet companion to our lives.
+                </h2>
+<div class="grid md:grid-cols-2 gap-16 text-editorial text-on-surface-variant font-light">
+<div class="space-y-6">
+<p class="text-lg">
+                            We believe in the power of the understated. At PURE, our design philosophy—what we call "Pure Ether"—is centered on the intentional removal of the unnecessary. We create garments that don't demand attention, but rather command respect through their silhouette and tactile integrity.
+                        </p>
+</div>
+<div class="space-y-6">
+<p class="text-lg">
+                            Commitment to quality over quantity isn't just a mantra; it's our architectural foundation. Each piece is curated to exist beyond seasons, designed to harmonize with the wearer's environment. We see our collections as a living archive of timeless forms and superior materiality.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Gallery -->
+<section class="py-24 space-y-32">
+<!-- Studio -->
+<div class="flex flex-col md:flex-row items-center gap-16 px-8 max-w-7xl mx-auto">
+<div class="w-full md:w-2/3 aspect-[16/9] overflow-hidden rounded-lg bg-surface-container-low">
+<img alt="The Studio" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A bright minimalist sunlit design studio with white walls, a large wooden table, and rolls of neutral fabric tucked in corners" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe2JgnVQl-I16AHLMyowHqokWXkLEvgcM7ZOIC4qzaB_b-0mu3PVRWk9GrZ1y4lj4vSbCyiU42O_D1qNlVCabGnTq595Q6lh0zVLxHvuoP2ZvYYzpAJdPsbf3FrtEyqj3LIpUq6FcREUUZCwV_dyazVvhhpjgrqzFXn6oDe1EBk-QRNOe-Dozr2FwvZoT-9BMZJaMiuloDG_JW4LOitgc-BOmMQirCPVMOm3XTSI2WYov-OPYY40M8bpK4dFMi0DOVpBRNi5kG0U4"/>
+</div>
+<div class="w-full md:w-1/3">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline mb-4 block">01 / Workspace</span>
+<h3 class="text-2xl font-light mb-4">The Studio</h3>
+<p class="text-sm text-on-surface-variant font-light leading-relaxed">Where silhouettes take shape. Our workspace is designed to foster clarity, ensuring every line drawn serves a functional purpose.</p>
+</div>
+</div>
+<!-- Textile -->
+<div class="flex flex-col md:flex-row-reverse items-center gap-16 px-8 max-w-7xl mx-auto">
+<div class="w-full md:w-2/3 aspect-[16/9] overflow-hidden rounded-lg bg-surface-container-low">
+<img alt="The Textile" class="w-full h-full object-cover" data-alt="Macro close-up shot of high-quality raw linen texture with soft shadows and visible intricate fiber weaving patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_6cmY8vCyp28XTy7SjgQyyzqo9AoGZUR3etY1lnSKu-7ry073ySs2FFiCKLugPRVHtCHT5AMx39KyJx4Vk0VJ2580JfjvTAO49fAoJ42c_vauZ72UQciEyL_IbO3rqIQsEoCG9hzSi-jUghunHzm5vM4kukkpO6jh85o-ejWAhYARSmk-gCExRAzQtWKiTK1hw8tpHbNZcjUG1ZarzDLjHyCxLVsAmcAn0oclO4o4T1yT-vcQqfZzUMvt1S-v2c1h60m6wOZhLEE"/>
+</div>
+<div class="w-full md:w-1/3">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline mb-4 block">02 / Materiality</span>
+<h3 class="text-2xl font-light mb-4">The Textile</h3>
+<p class="text-sm text-on-surface-variant font-light leading-relaxed">Touch is our primary language. We source ethically produced natural fibers that age with grace and breathe with the body.</p>
+</div>
+</div>
+<!-- Design -->
+<div class="flex flex-col md:flex-row items-center gap-16 px-8 max-w-7xl mx-auto">
+<div class="w-full md:w-2/3 aspect-[16/9] overflow-hidden rounded-lg bg-surface-container-low">
+<img alt="The Design" class="w-full h-full object-cover" data-alt="Minimalist cream-colored wool coat detail focusing on a single hidden seam and a clean architectural lapel edge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCUmp-eD-oi6c5EOIRngbm0rSd9NitN4N8m0AnavmafFuImcb-yehSn3IGKwmFTJDW9vlKLdmAhVrTIyVOZmGAtf5qnP0PeS8OzPUvLUX-UTD6pKiaKMP7cNCMqc7pfuEAfI0zoNGdXsDTwgLOiE-3eQKhHX9ggWSHV8boTB50VbprfzBF39En4ZL1j35AN7GhhoMxuTI9yoCg9rbYiA0wUmqzZWPquYC-wMp54xII0rauCuvNnIT4hd8siw6FYb2xpDsexNTemRI"/>
+</div>
+<div class="w-full md:w-1/3">
+<span class="text-[10px] font-bold tracking-widest uppercase text-outline mb-4 block">03 / Precision</span>
+<h3 class="text-2xl font-light mb-4">The Design</h3>
+<p class="text-sm text-on-surface-variant font-light leading-relaxed">The beauty of the hidden detail. Our garments feature reinforced internal seams and thoughtful proportions for ultimate longevity.</p>
+</div>
+</div>
+</section>
+<!-- Sustainability Commitment -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-5xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-3xl font-light tracking-tight mb-4">Honest Foundations</h2>
+<div class="w-12 h-[1px] bg-primary mx-auto opacity-30"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-16">
+<div class="text-center space-y-4">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="eco">eco</span>
+<h4 class="text-[11px] font-bold tracking-[0.2em] uppercase">Ethically Sourced</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Working exclusively with certified mills that prioritize ecological preservation and zero-waste patterns.</p>
+</div>
+<div class="text-center space-y-4">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="diversity_3">diversity_3</span>
+<h4 class="text-[11px] font-bold tracking-[0.2em] uppercase">Fair Labor</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Our partners are treated with dignity, receiving living wages and operating in safe, light-filled environments.</p>
+</div>
+<div class="text-center space-y-4">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="inventory_2">inventory_2</span>
+<h4 class="text-[11px] font-bold tracking-[0.2em] uppercase">Circular Archive</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">A take-back program designed to ensure that PURE pieces never reach a landfill, being reborn or recycled.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact -->
+<section class="py-32 px-8">
+<div class="max-w-xl mx-auto text-center space-y-12">
+<div class="space-y-4">
+<h3 class="text-2xl font-light">Join the Archive</h3>
+<p class="text-sm text-on-surface-variant font-light">Subtle updates on new drops and editorial insights.</p>
+</div>
+<form class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg px-6 py-4 text-sm focus:ring-0 focus:bg-surface-container-lowest transition-colors ghost-border" placeholder="email address" type="email"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-[10px] font-bold tracking-widest uppercase hover:opacity-70 transition-opacity" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f0f4f7] dark:bg-[#1a2124] w-full py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<span class="text-lg font-light tracking-widest text-[#2a3439] dark:text-[#f7f9fb]">PURE</span>
+<div class="flex gap-8 text-[11px] font-medium tracking-[0.05em] uppercase text-[#515f74] dark:text-[#a9b4b9]">
+<a class="hover:text-[#2a3439] dark:hover:text-[#f7f9fb] transition-colors" href="#">Collections</a>
+<a class="hover:text-[#2a3439] dark:hover:text-[#f7f9fb] transition-colors text-[#2a3439] dark:text-[#f7f9fb] border-b border-[#2a3439] pb-1" href="#">The Archive</a>
+<a class="hover:text-[#2a3439] dark:hover:text-[#f7f9fb] transition-colors" href="#">Sustainability</a>
+<a class="hover:text-[#2a3439] dark:hover:text-[#f7f9fb] transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-6 items-center">
+<a class="opacity-80 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined text-xl" data-icon="public">public</span></a>
+<a class="opacity-80 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined text-xl" data-icon="share">share</span></a>
+</div>
+<p class="text-[11px] font-medium tracking-[0.05em] uppercase text-[#515f74] dark:text-[#a9b4b9]">© 2024 PURE. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>

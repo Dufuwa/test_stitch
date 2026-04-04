@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#a9b4b9",
+              "on-secondary-container": "#4f5257",
+              "surface-dim": "#cfdce3",
+              "tertiary": "#5b5d78",
+              "on-tertiary-fixed": "#393c55",
+              "surface-tint": "#515f74",
+              "surface-bright": "#f7f9fb",
+              "on-secondary-fixed": "#3d3f44",
+              "on-tertiary": "#fbf8ff",
+              "secondary": "#5d5f64",
+              "tertiary-container": "#dcddfe",
+              "on-error-container": "#752121",
+              "error-container": "#fe8983",
+              "tertiary-fixed-dim": "#cecfef",
+              "inverse-primary": "#d5e3fd",
+              "error": "#9f403d",
+              "surface-container-low": "#f0f4f7",
+              "secondary-container": "#e1e2e9",
+              "on-tertiary-fixed-variant": "#565873",
+              "primary-container": "#d5e3fd",
+              "tertiary-fixed": "#dcddfe",
+              "primary-fixed": "#d5e3fd",
+              "on-primary-fixed": "#324054",
+              "inverse-surface": "#0b0f10",
+              "surface-variant": "#d9e4ea",
+              "on-primary-fixed-variant": "#4e5c71",
+              "surface": "#f7f9fb",
+              "on-tertiary-container": "#4c4e69",
+              "outline": "#717c82",
+              "primary-fixed-dim": "#c7d5ee",
+              "surface-container-high": "#e1e9ee",
+              "on-primary": "#f6f7ff",
+              "on-secondary-fixed-variant": "#595b61",
+              "surface-container-highest": "#d9e4ea",
+              "primary-dim": "#455368",
+              "on-surface": "#2a3439",
+              "on-error": "#fff7f6",
+              "secondary-fixed": "#e1e2e9",
+              "on-background": "#2a3439",
+              "on-primary-container": "#455367",
+              "surface-container": "#e8eff3",
+              "on-secondary": "#f8f8ff",
+              "inverse-on-surface": "#9a9d9f",
+              "tertiary-dim": "#4f516c",
+              "primary": "#515f74",
+              "background": "#f7f9fb",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#566166",
+              "error-dim": "#4e0309",
+              "secondary-fixed-dim": "#d3d4da",
+              "secondary-dim": "#515358"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 backdrop-blur-xl shadow-none no-border tonal-shift">
+<nav class="flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:opacity-70 transition-opacity duration-300">menu</span>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="text-xl font-light tracking-[0.3em] text-slate-800 uppercase font-inter">PURE</h1>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:opacity-70 transition-opacity duration-300">search</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer hover:opacity-70 transition-opacity duration-300">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Breadcrumb -->
+<nav class="mb-12 flex items-center gap-2 text-[0.6875rem] uppercase tracking-widest text-on-surface-variant font-label">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="opacity-30">/</span>
+<a class="hover:text-primary transition-colors" href="#">Shop</a>
+<span class="opacity-30">/</span>
+<span class="text-on-surface">Essential Cotton Tee</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Hero Product Image (Asymmetric Layout) -->
+<div class="lg:col-span-7 space-y-8">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded-lg">
+<img alt="Clean minimal shot of a premium white cotton t-shirt" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="studio shot of a high-quality white cotton t-shirt draped elegantly on a minimalist background with soft directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_VGFLfnadjqoQxUIgfB7rQd1mL4e-M2w4NQI4joNaeGbcB_SAdYe70G_qYvvWKwiFgQVlVDbdycqYw7sNHv09frmaykPGIXK0YHy71qT_AgTKCaFWXKtVIRc_OKoqr0j631RfBgcO39rj_bqshPoNlFCmOajFlT5C8mdygQQdjlXjbIw2_LkCKMjE1hz_snYmGDXkoq7IsIrjWUnrCwKN1dSBUXwJI7O-H0rXwmXLlD7txTjYbbLuD9uPutA1AnzgoLzPO2-JhPM"/>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="aspect-[3/4] bg-surface-container-low rounded-lg overflow-hidden">
+<img alt="Detail of fabric texture" class="w-full h-full object-cover" data-alt="extreme close up of white organic cotton fabric weave showing premium texture and soft fibers under natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPBSGpNjbvUVRY5piuhQr79SsLjaKiS-xWVfiQZzmz1G54XREF9xNqKHk2-EbCEE-ZaWPmFEkiXWUNiPWPMYfbKgChXKdG4dzkTTy6a9WKeaSUFlOzrNlolK-ljK6Cu2Ocw1L40Wdh4BKhLAcUk3lc-ViZqCUnU1iX4Iuiw2MCw6e79HFXs-9QQyA3nZwtFxWAHsx5fF46CNqRkkQyiWVhCb3sdYbse0OAZZTbasbqBfN8IQ1XOcgasWRs4UHslfGF5pcXz57e2Mc"/>
+</div>
+<div class="aspect-[3/4] bg-surface-container-low rounded-lg overflow-hidden translate-y-12">
+<img alt="Lifestyle shot of tee" class="w-full h-full object-cover" data-alt="man wearing a minimalist white cotton t-shirt standing against a clean architectural concrete wall in soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvOKTfS1WEOccGJ3IwkVj0yiUAFqMQMsG8DsStpM0K_tFj7GBR2u1QJo52ZA4BVoTYZlOtyGYPuyWb30evrsMvhOSQt6umzn2QmlrVntK-7NSfoLULHTlAWWrJAiwI4OBHbpDVCYWxrdMGmDhuMij3fjFph1JqI_9HnqttgxEJ_f1riFvdOaj-PZ9DG9ueI5j2JmZMr5fC1riVYHNVtiSWOVUZjaDfA1nZT2RbsWx7m_vOXjTP-LC7gpH-pLy_inGp-9jD6vbTZso"/>
+</div>
+</div>
+</div>
+<!-- Product Details Section -->
+<div class="lg:col-span-5 lg:sticky lg:top-32 space-y-10">
+<header class="space-y-4">
+<h2 class="text-4xl font-light tracking-tight text-on-surface leading-tight">Essential Cotton Tee</h2>
+<p class="text-xl font-medium text-primary-dim">$35.00</p>
+</header>
+<div class="space-y-8">
+<!-- Color Selection -->
+<div class="space-y-4">
+<span class="text-[0.6875rem] uppercase tracking-widest text-on-surface-variant block">Color</span>
+<div class="flex gap-4">
+<button class="w-8 h-8 rounded-full bg-white ring-2 ring-primary ring-offset-2 transition-all" title="White"></button>
+<button class="w-8 h-8 rounded-full bg-[#D1D1D1] ring-1 ring-outline-variant ring-offset-2 transition-all hover:ring-2" title="Heather Gray"></button>
+<button class="w-8 h-8 rounded-full bg-[#1A2238] ring-1 ring-outline-variant ring-offset-2 transition-all hover:ring-2" title="Deep Navy"></button>
+</div>
+</div>
+<!-- Size Selection -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-[0.6875rem] uppercase tracking-widest text-on-surface-variant">Size</span>
+<button class="text-[0.6875rem] uppercase tracking-widest text-primary underline underline-offset-4">Size Guide</button>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full border border-outline-variant text-sm hover:border-primary transition-colors">S</button>
+<button class="px-6 py-2 rounded-full border-2 border-primary text-sm font-semibold">M</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-sm hover:border-primary transition-colors">L</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-sm hover:border-primary transition-colors">XL</button>
+</div>
+</div>
+<!-- CTA Actions -->
+<div class="flex gap-4 pt-4">
+<button class="flex-1 bg-primary text-on-primary h-14 rounded-lg font-medium tracking-wide flex items-center justify-center gap-2 hover:bg-primary-dim transition-colors">
+                            Add to Bag
+                        </button>
+<button class="w-14 h-14 border border-outline-variant rounded-lg flex items-center justify-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-on-surface">favorite</span>
+</button>
+</div>
+<!-- Collapsible Info Sections -->
+<div class="pt-8 space-y-0 divide-y divide-outline-variant/20">
+<div class="py-6 group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="text-sm font-medium uppercase tracking-wider text-on-surface">Description</h3>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-surface transition-colors">add</span>
+</div>
+<div class="mt-4 text-sm leading-relaxed text-on-surface-variant max-w-md">
+                                Crafted from 100% organic Peruvian Pima cotton. A heavyweight essential designed for a relaxed, architectural fit that maintains its structure over time.
+                            </div>
+</div>
+<div class="py-6 group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="text-sm font-medium uppercase tracking-wider text-on-surface">Sustainability</h3>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-surface transition-colors">add</span>
+</div>
+</div>
+<div class="py-6 group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="text-sm font-medium uppercase tracking-wider text-on-surface">Shipping &amp; Returns</h3>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-surface transition-colors">add</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Section -->
+<section class="mt-32 pt-24 border-t border-outline-variant/10">
+<div class="max-w-4xl mx-auto text-center space-y-12">
+<span class="text-[0.6875rem] uppercase tracking-[0.3em] text-primary">The Archive Philosophy</span>
+<h2 class="text-5xl font-light tracking-tighter leading-tight italic">"Simplicity is the ultimate sophistication. We strip away the excess to reveal the essence of form."</h2>
+<div class="h-px w-24 bg-primary mx-auto opacity-20"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-24 bg-slate-100 dark:bg-slate-900 tonal-shift via surface-container-low">
+<div class="flex flex-col items-center gap-12 max-w-7xl mx-auto px-8">
+<div class="text-lg font-light tracking-widest text-slate-800 dark:text-slate-200 uppercase font-inter">PURE</div>
+<nav class="flex flex-wrap justify-center gap-x-12 gap-y-6">
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Sustainability</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Archive</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Care Guide</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Contact</a>
+</nav>
+<div class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-600 dark:text-slate-400 opacity-60">
+                © 2024 PURE. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

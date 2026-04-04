@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PURE | Information</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f7f9fb",
+                        "on-primary-fixed-variant": "#4e5c71",
+                        "on-error": "#fff7f6",
+                        "primary-fixed-dim": "#c7d5ee",
+                        "on-surface-variant": "#566166",
+                        "primary-fixed": "#d5e3fd",
+                        "secondary-dim": "#515358",
+                        "outline": "#717c82",
+                        "error": "#9f403d",
+                        "outline-variant": "#a9b4b9",
+                        "secondary": "#5d5f64",
+                        "on-secondary-fixed-variant": "#595b61",
+                        "secondary-fixed-dim": "#d3d4da",
+                        "surface-container-high": "#e1e9ee",
+                        "on-tertiary-container": "#4c4e69",
+                        "background": "#f7f9fb",
+                        "surface": "#f7f9fb",
+                        "surface-container-low": "#f0f4f7",
+                        "tertiary": "#5b5d78",
+                        "tertiary-container": "#dcddfe",
+                        "secondary-fixed": "#e1e2e9",
+                        "inverse-on-surface": "#9a9d9f",
+                        "on-secondary-container": "#4f5257",
+                        "tertiary-fixed-dim": "#cecfef",
+                        "surface-container": "#e8eff3",
+                        "on-primary": "#f6f7ff",
+                        "on-surface": "#2a3439",
+                        "surface-variant": "#d9e4ea",
+                        "surface-container-highest": "#d9e4ea",
+                        "on-secondary-fixed": "#3d3f44",
+                        "inverse-surface": "#0b0f10",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#752121",
+                        "inverse-primary": "#d5e3fd",
+                        "on-background": "#2a3439",
+                        "primary": "#515f74",
+                        "on-primary-container": "#455367",
+                        "primary-dim": "#455368",
+                        "error-dim": "#4e0309",
+                        "surface-dim": "#cfdce3",
+                        "tertiary-dim": "#4f516c",
+                        "on-tertiary-fixed-variant": "#565873",
+                        "tertiary-fixed": "#dcddfe",
+                        "on-tertiary-fixed": "#393c55",
+                        "surface-tint": "#515f74",
+                        "secondary-container": "#e1e2e9",
+                        "on-secondary": "#f8f8ff",
+                        "on-primary-fixed": "#324054",
+                        "on-tertiary": "#fbf8ff",
+                        "primary-container": "#d5e3fd",
+                        "error-container": "#fe8983"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 backdrop-blur-xl flex justify-center items-center px-6 py-4">
+<div class="absolute left-6">
+<span class="material-symbols-outlined text-slate-700 hover:opacity-70 transition-opacity cursor-pointer">close</span>
+</div>
+<h1 class="text-2xl font-light tracking-[0.2em] text-slate-800 uppercase font-headline">PURE</h1>
+</header>
+<main class="pt-24 pb-32 min-h-screen">
+<div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Checkout Form Section (Left) -->
+<div class="lg:col-span-7 space-y-16">
+<!-- Progress Indicator (Custom Implementation following PURE aesthetic) -->
+<nav class="hidden md:block">
+<div class="flex items-center space-x-4 text-[10px] uppercase tracking-widest font-semibold">
+<span class="text-on-surface border-b border-on-surface pb-1">1. Information</span>
+<span class="text-outline-variant/60">/</span>
+<span class="text-outline-variant">2. Payment</span>
+<span class="text-outline-variant/60">/</span>
+<span class="text-outline-variant">3. Confirmation</span>
+</div>
+</nav>
+<!-- Contact Information -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h2 class="text-xl font-light tracking-tight text-on-surface uppercase">Contact Information</h2>
+<button class="text-[10px] uppercase tracking-widest underline underline-offset-4 text-outline hover:text-on-surface transition-colors">Login</button>
+</div>
+<div class="space-y-4">
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1 group-focus-within:text-primary transition-colors" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm placeholder:text-outline-variant/50" id="email" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+</section>
+<!-- Shipping Address -->
+<section>
+<h2 class="text-xl font-light tracking-tight text-on-surface uppercase mb-6">Shipping Address</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">First Name</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">Last Name</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+<div class="md:col-span-2 group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">Address</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+<div class="md:col-span-2 group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">Apartment, suite, etc. (optional)</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">City</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">State</label>
+<select class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm appearance-none">
+<option>NY</option>
+<option>CA</option>
+<option>TX</option>
+</select>
+</div>
+<div class="group">
+<label class="block text-[10px] uppercase tracking-widest text-outline-variant mb-1">Zip Code</label>
+<input class="w-full bg-surface-container-low border-0 px-4 py-4 rounded-lg focus:ring-1 focus:ring-primary/30 focus:bg-surface-container-lowest transition-all duration-300 outline-none text-sm" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Footer -->
+<div class="flex flex-col md:flex-row items-center justify-between pt-8 space-y-6 md:space-y-0">
+<a class="text-[10px] uppercase tracking-widest text-outline hover:text-on-surface transition-colors flex items-center" href="#">
+<span class="material-symbols-outlined text-sm mr-2">chevron_left</span>
+                        Return to Bag
+                    </a>
+<button class="w-full md:w-auto px-12 py-5 bg-primary text-on-primary rounded-lg text-xs uppercase tracking-widest font-semibold hover:opacity-90 transition-all duration-300 shadow-xl shadow-primary/10">
+                        Continue to Payment
+                    </button>
+</div>
+</div>
+<!-- Order Summary Section (Right) -->
+<aside class="lg:col-span-5">
+<div class="sticky top-32 space-y-10">
+<!-- Summary Card -->
+<div class="bg-surface-container-low p-8 rounded-xl space-y-8">
+<h3 class="text-xs uppercase tracking-widest font-bold text-on-surface/80 border-b border-outline-variant/10 pb-4">Order Summary</h3>
+<!-- Items -->
+<div class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="relative w-20 h-24 bg-surface-variant overflow-hidden rounded">
+<img class="w-full h-full object-cover" data-alt="studio shot of a high-end beige cashmere sweater on a minimalist background with soft editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEJPHHs1FZ28YEWGjaPNt0PDYXZ-FutgprtMjEkRwnm8uM1jo-ZJ5Gb_WlqqKTUVBjsRheiAl5UK-zNzXGNqSobVc5V79CeWvz9Bb2mB6waBLz-DysFGcHYu3LEUHYBpFK4cvAajPT_AdXqBgO1FjG4FkfDR__wBFAPSQ6ajRIssghehdN5oboPI739AMijTgAV_oh6we3mrRwblPM4Q2noBNK1y4wFvR3A1h6sMvAqjuZsXpZBNG_guC6exkMFy9ubey5_vrdff4"/>
+<span class="absolute -top-2 -right-2 w-5 h-5 bg-primary text-on-primary text-[10px] flex items-center justify-center rounded-full">1</span>
+</div>
+<div class="flex-1 space-y-1">
+<h4 class="text-sm font-medium text-on-surface">Cloud Cashmere Knit</h4>
+<p class="text-[10px] text-outline-variant uppercase tracking-wider">Size: M | Color: Sand</p>
+</div>
+<span class="text-sm font-medium text-on-surface">$120.00</span>
+</div>
+</div>
+<!-- Calculations -->
+<div class="space-y-3 pt-6 border-t border-outline-variant/10">
+<div class="flex justify-between text-xs tracking-tight text-on-surface/60">
+<span>Subtotal</span>
+<span>$120.00</span>
+</div>
+<div class="flex justify-between text-xs tracking-tight text-on-surface/60">
+<span>Shipping</span>
+<span class="italic">Calculated at next step</span>
+</div>
+<div class="flex justify-between text-lg font-light tracking-tight text-on-surface pt-4">
+<span>Total</span>
+<div class="text-right">
+<span class="text-[10px] text-outline-variant block leading-none mb-1">USD</span>
+<span>$120.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Discount Code -->
+<div class="flex space-x-2">
+<input class="flex-1 bg-transparent border-b border-outline-variant/30 py-3 text-sm focus:border-primary outline-none transition-colors placeholder:text-outline-variant/40" placeholder="Discount Code" type="text"/>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface text-[10px] uppercase tracking-widest font-bold hover:bg-surface-variant transition-colors rounded">Apply</button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar from JSON (Visible on Mobile) -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white/80 backdrop-blur-lg border-t border-slate-100 flex justify-around items-center px-4 pb-safe shadow-[0_-10px_30px_rgba(0,0,0,0.03)] h-20">
+<!-- Information (Active) -->
+<div class="flex flex-col items-center justify-center text-slate-900 border-t-2 border-slate-900 pt-2 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined mb-1" data-icon="info">info</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Information</span>
+</div>
+<!-- Payment (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-300 pt-2 hover:text-slate-500 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined mb-1" data-icon="payments">payments</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Payment</span>
+</div>
+<!-- Confirmation (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-300 pt-2 hover:text-slate-500 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined mb-1" data-icon="check_circle">check_circle</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-semibold">Confirmation</span>
+</div>
+</footer>
+</body></html>

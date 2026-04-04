@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#566166",
+              "secondary-container": "#e1e2e9",
+              "on-secondary-fixed-variant": "#595b61",
+              "on-tertiary-fixed-variant": "#565873",
+              "on-primary-container": "#455367",
+              "secondary-fixed": "#e1e2e9",
+              "inverse-surface": "#0b0f10",
+              "surface-container-highest": "#d9e4ea",
+              "surface-bright": "#f7f9fb",
+              "on-error-container": "#752121",
+              "tertiary": "#5b5d78",
+              "tertiary-fixed": "#dcddfe",
+              "secondary": "#5d5f64",
+              "tertiary-fixed-dim": "#cecfef",
+              "on-primary": "#f6f7ff",
+              "inverse-primary": "#d5e3fd",
+              "secondary-fixed-dim": "#d3d4da",
+              "tertiary-container": "#dcddfe",
+              "on-secondary-container": "#4f5257",
+              "on-tertiary-fixed": "#393c55",
+              "on-tertiary": "#fbf8ff",
+              "error": "#9f403d",
+              "surface": "#f7f9fb",
+              "primary": "#515f74",
+              "surface-container-high": "#e1e9ee",
+              "on-tertiary-container": "#4c4e69",
+              "tertiary-dim": "#4f516c",
+              "outline-variant": "#a9b4b9",
+              "error-container": "#fe8983",
+              "surface-container": "#e8eff3",
+              "surface-tint": "#515f74",
+              "secondary-dim": "#515358",
+              "on-secondary": "#f8f8ff",
+              "inverse-on-surface": "#9a9d9f",
+              "on-surface": "#2a3439",
+              "error-dim": "#4e0309",
+              "on-background": "#2a3439",
+              "background": "#f7f9fb",
+              "on-secondary-fixed": "#3d3f44",
+              "primary-container": "#d5e3fd",
+              "primary-fixed-dim": "#c7d5ee",
+              "outline": "#717c82",
+              "on-error": "#fff7f6",
+              "on-primary-fixed": "#324054",
+              "surface-variant": "#d9e4ea",
+              "surface-dim": "#cfdce3",
+              "on-primary-fixed-variant": "#4e5c71",
+              "surface-container-low": "#f0f4f7",
+              "primary-fixed": "#d5e3fd",
+              "primary-dim": "#455368",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Inter", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (From Shared Components JSON) -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl flex justify-between items-center px-8 py-6 max-w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-600 dark:text-slate-300 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-bold tracking-[0.2em] text-slate-800 dark:text-slate-100 font-inter">PURE</span>
+</div>
+<div class="hidden md:flex items-center gap-12">
+<a class="text-slate-900 dark:text-white font-medium border-b border-slate-900 dark:border-white pb-1 font-inter tracking-tight" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors font-inter tracking-tight" href="#">Shop</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors font-inter tracking-tight" href="#">Journal</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-slate-600 dark:text-slate-300 hover:opacity-80 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="hidden sm:inline text-xs uppercase tracking-widest">Search</span>
+</button>
+<button class="text-slate-600 dark:text-slate-300 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[795px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-low">
+<img alt="PURE Essential Wear" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Minimalist high-end fashion studio shot of a person in a neutral beige linen shirt against a soft white gallery wall with clean shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE0T6ZUTLCVppHRA9G1BJUiw4tBa7MJFsuFHBxSFiMLk7rtai6QT0FborR7xE8CIgrpdG7kcEx2H3FxOEH3x_dq96rAIXeURP7EY5EH5a3RB1wmiSsvnJAPeNyuHrsTdwOZ95TlJITHOm3vV1N8ogXNyKmMfnSY7xuUE_0vWWU1ul69F41kM64QQFj1B26ez3KP13sxj7lidxzYEXpzMfbwt_JvL_4DYebOowdHOb7Ga9-WDYEnBE4YxmDUkx6XNwVRm6rXGasciA"/>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<span class="label-sm text-[0.6875rem] uppercase tracking-[0.3em] text-on-surface-variant mb-8 block">Collection 01</span>
+<h1 class="text-5xl md:text-7xl lg:text-[5rem] font-bold tracking-tight text-on-surface mb-6 leading-tight">
+                    Essential Wear for <br/>Every Day.
+                </h1>
+<p class="text-xl md:text-2xl font-light text-on-surface-variant mb-12 tracking-wide">
+                    Simple. Timeless.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="bg-primary hover:bg-primary-dim text-on-primary px-10 py-4 rounded-lg font-medium transition-all duration-300 tracking-wide text-sm">
+                        Shop Collection
+                    </button>
+<button class="text-on-surface border-b border-on-surface pb-1 hover:opacity-70 transition-opacity font-medium tracking-wide text-sm">
+                        View Lookbook
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Categories (Bento-style Grid) -->
+<section class="py-32 px-8 max-w-[1400px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Women -->
+<a class="group relative aspect-square overflow-hidden rounded-lg bg-surface-container" href="#">
+<img alt="Women" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a woman wearing a minimalist white cotton dress in bright daylight, editorial style photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCfs0yEr7WbdMMutnm07xtNARcai_SeAVXI4uBMWZbN8kaDkSclo5XDvcTX8AsjPsViri1Bufc9scOGwx_6rWWwyQvmKwL_b2mLj7jdG8ceb2kl1Ce9GxgmNMKw6pq8J-DKOMihXP9Hgil-4szppdiPb1Og9s5S4BL1sMk20jSyoMo80wD-xKTGvmFhW_LF9uhAHc0XOuDVI64T1Oq4OK5E6q3OL0svRke1IZKjAzo1Vq_Bh87CqzKRafAkQP77MCYjXdCnTS6O_4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-xl font-bold tracking-widest text-white uppercase">Women</h3>
+</div>
+</a>
+<!-- Men -->
+<a class="group relative aspect-square overflow-hidden rounded-lg bg-surface-container" href="#">
+<img alt="Men" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Portrait of a man in a crisp charcoal grey t-shirt, studio lighting, minimal aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBewwIr9Ub_M4i9jEelrAb9YMum8AwuTnBgI6rsnMJBV13jVTYW1fZIzi7QG-oK5LaQL8cL_XxG8oqwvSUtyUf8pB5vP7JUw1F13siINAsBHwiBq7isL5iTbreULQFIXMl9ghVpqcyq1Pw4gfAlXka6CxAyyoBpN1mTvSnewzzWSLbPQiDHiSJcU144UJD5a8UgkuKREtKPpSSiP0hviCUY2oiO060a-vdymr9aRaUmAuhCPvVVSwYVaRssvfaHXYcQp2N0TKMBOag"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-xl font-bold tracking-widest text-white uppercase">Men</h3>
+</div>
+</a>
+<!-- Unisex -->
+<a class="group relative aspect-square overflow-hidden rounded-lg bg-surface-container" href="#">
+<img alt="Unisex" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Oversized beige hoodie hung on a minimal wood and metal rack against a white wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBetW51dHyscSxATfUocK-M7qmiOG_16S_3gkbgxGKxo8SkKY9MAAX961nVzK0Rh6Vmj6Trcf5flObC8_KwYQwPC7UEdUHJfXYSvK4-C5Balot7jvL6fXm5_qhQfUcVGOKP9VrCpbnnVgTKfyqhxbJ3J5-hWu5Q4NseZUbFVjLlkZgS2p-AZAG44YfPsJ4-5iZxms9bkIa-_6-hV_-t95Kk79nZO8hI1exr1OBwhZpfmO17hQE28CBZZlhOgWfyPYU-7Uw1Ysxn9Us"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-xl font-bold tracking-widest text-white uppercase">Unisex</h3>
+</div>
+</a>
+<!-- Kids -->
+<a class="group relative aspect-square overflow-hidden rounded-lg bg-surface-container" href="#">
+<img alt="Kids" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Set of small organic cotton children's clothing laid out neatly on a light wood floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlOhTLrmk20lgm4AaKM1qx6GLEnD9HU5c3IAzhupLdi22_nzEa3gvTNWFdEMpPC7qTUcS24TM0yyZOQUTJMM2gjmQ5R_Fro1rv0ixntzkUBW4n2nb_XVE5Q9HKENwRUnnpBSZk3Ua0VlOPvDduScnj_3zhOaifVdHa99zNhFGBY9vn4-XQPtr2CTvCP8gx6F9RFmvveQNmh42pdAe_aP6f2Aaahr3xFTqb5yVDcegaLg21Tcql6MhFL0XIBeezyQth_Q8snHQjaf8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-xl font-bold tracking-widest text-white uppercase">Kids</h3>
+</div>
+</a>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="pb-32 px-8 max-w-[1400px] mx-auto">
+<div class="flex items-baseline justify-between mb-16">
+<div>
+<span class="text-[0.6875rem] uppercase tracking-[0.2em] text-on-surface-variant font-bold">Featured Items</span>
+<h2 class="text-3xl font-bold tracking-tight text-on-surface mt-2">The Archive Essentials</h2>
+</div>
+<a class="text-sm font-medium border-b border-on-surface pb-1 hover:opacity-70 transition-opacity uppercase tracking-widest" href="#">View All</a>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-20">
+<!-- Product 1 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Basic Tee" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Front view of a premium white heavy cotton t-shirt on a minimal grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQaCgdWPgqc31Sx6m8Z9vx7vpCZQXMLT-nrL2lVV2NsfgrapAXwJkrFrnnvlffLWZUtY1I0Hytothvt3agcZRi95cWEGjR6UTmLRVWqfwBV8X-XpxSQY2SQpxYqtwqQ6d-PwYE-V-6CwIV6lYYej9bit0p0OJQ3w3nUCwXJ1CefIskZ5QQrVKPgY9BTqjz40jliXQT1nvyKna0m8V41OzCUbrKBbd7IXIFhivABbTeJ-BuhTBfw86fbBmACsxvnekb3H9Vyq2U4pc"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Heavy Cotton Tee</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Bone White</p>
+<p class="text-sm font-bold text-on-surface pt-2">$45.00</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Knit Sweater" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Soft charcoal grey knit sweater detail shot on a wooden mannequin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY2I69HX9Vd3BBxv6rCxMnUYtag1B2dH6saOkmhdM3nHwze1avFwPFbxwvFLaPTjbvg5jdLzkq6hOwahhDAI-qG75dQuFjzPSAwjwUhIbhV6hwZoY_iGqrfZRwsLsO9-rpAwd1uguZok6I2Bgyu015ZV4GLjm1irllJof0LYE5fV6FipJywDhRERa_-Iu3mAb_eQJmvaPgUp_0nPAYky6sv8gpYJTnCEp99GYDkzmHdxXNOCs7I8ImSGP7qm3DDcHLbf2OE-DMy-8"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Minimalist Crewneck</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Slate Grey</p>
+<p class="text-sm font-bold text-on-surface pt-2">$120.00</p>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Tailored Pants" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Tailored black chinos folded on a white marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDimiwfByDmyoiZjgX1eUrbYqavcfRhi07gvIa_RjnBYLV5-DuGDN7szKpnOpljQBX1cBGvCxCxofLA_zhdsgXJrZeZ4TWjSOGD2xOgIKu5bV6wo1OAMMjZwQcSgH5UlWAbFlQ2rs_GNwdsCaRWDB8Zp66uCRvcqYVX4UGDs2BXrSeBwLXcAVCtL_ix6PDNJy9E3Eygj0NOf47hR6qa578nO_5yvnOlmPGa9-H6wYLaLXh22-Yo0HKlB1lXdqj4Q_42Pz1giV-6O9g"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Structure Chino</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Obsidian</p>
+<p class="text-sm font-bold text-on-surface pt-2">$85.00</p>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Linen Shirt" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Crisp white linen button down shirt hanging on a minimalist black hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeQjg0igSq3xcQ7obLV47gL4PKe3eI8b5laT72_K-10eAlw0JP7ouflutvA1FiXbxsHEA7LzNce2NPNtW8IsYQ39N0ndj4Od_rnMqNNkro0jG0J2S_3eWewmRdu822BKUmSGsNmdUCigdYkA8lq5gemJ9GYmoE8l2nXmo5vdrP5pL6iVu37wy0_R12Zchtj9GM97wLT_pqk_9Y7KSCwQjJJKLgP9tDK-wZuQaolNSKBSyVv8UG_DucR3FsOUFkBPuf5tseJ09aoL0"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Daily Linen Shirt</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Optical White</p>
+<p class="text-sm font-bold text-on-surface pt-2">$95.00</p>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Ribbed Beanie" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Oatmeal colored ribbed beanie hat on a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9K7zLC7d9rnVXKahh90Knpmbhk2iR78fsrZOfiLjawtzPNXH4jBPmk9WBANRVhJTgsuQkxEXGRNDQqpUxLYxduBl4eJ8T335ZQI7owCfimJZE_K5PSNpH58uJGc_413aPkDXKd14Kl2jAfid-L1wDbWwy94MojynZs4XUOCpF3XEbR3atmD6nl8ID4adEBGyjzFG-kh65yadMiQmVfSFtKi_bo8u2Wb4svTt5usnG3XOM1reyeRQs4GQbjy_qXp99M6YxKthNRWI"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Ribbed Beanie</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Oatmeal</p>
+<p class="text-sm font-bold text-on-surface pt-2">$35.00</p>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Essential Hoodie" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Navy blue organic cotton hoodie, clean minimalist studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZLx7NmJ9OLsb9ytXHmOyq6k64XQdTQ4eN2_6Tjh9N_Q8InRs_sAmn1ovIgd1dNNS4Zk595U3i7ai0uOMgrDDsXRdH2Wh_KB8xod7QXXz1UFtGFdmGcW13Bc2dHxt_1AOFOu_PnrXYKOLhNTxu-XmDIhLPtDC-a6Ku7oIclLxJA6Bf8GG2fg7k4mQeAxbjR9Mj1o1IYOyDSUQT_8gZ5sWXBia74FWSBG7p0RBaJkA3RPs3yElGtevXSHtssfM_bJhGMumsuSAg62Q"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Archive Hoodie</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Midnight</p>
+<p class="text-sm font-bold text-on-surface pt-2">$110.00</p>
+</div>
+</div>
+<!-- Product 7 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Oversized Tee" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Woman in a oversized charcoal grey t-shirt tucked into black trousers, minimal urban look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIehL_R3uRA5zKtMvCmcnJroZfobhTQEvUpd0x-IIi071Z10w3kOIXarNodDMRJfQOcAXBEG-QiomQFzLHLw2s6D8qOr_wJEiI3KFoJYpU7v76JZ4at0I9jDnoHgnfXmVxyr72cd6FNc_8h-FsVoN7JPNxvlyST8cK1ZoKKfHp5SHYqHj_DCIMSEoNIdejCqpElasUH36gEM7vQN2BRwa0OxGABOwu8jUzTvE8k41cqzU7f5MGOTHgfNWU6oqmPZmZ1FavpxKwahE"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Relaxed Box Tee</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Stone Grey</p>
+<p class="text-sm font-bold text-on-surface pt-2">$50.00</p>
+</div>
+</div>
+<!-- Product 8 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Cashmere Cardigan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Soft light beige cashmere cardigan detail, close up texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWABheFSM4tfshKGTVw-8wBXfXadz3RtygAamFs5qcr4JVVIRUX1nTkieanB2CVsjVwIqyn36u8JzsgPWhgNGOgjEBbDlLpBKAvQuj5Mkmdmx92nQQglZo6fiH3eCnbdj93v0IuSgq24Dxcc9vJpWfW7iT1AxBP8LsFliPU1Jjf2VLMYmQ0Oy637GOqLJilFU4PWx9joYICBO1TSWytCsCnigZHsAPrrigok5QuF2RGY0WY9mbAz8B1mhroQlncoconZc8XKHQLjU"/>
+<div class="absolute bottom-4 left-4 right-4 translate-y-12 group-hover:translate-y-0 transition-transform duration-300">
+<button class="w-full bg-surface-container-lowest text-on-surface py-3 rounded-lg text-sm font-semibold shadow-xl flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                                Add to Bag
+                            </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium text-on-surface tracking-wide">Cloud Cardigan</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Sand</p>
+<p class="text-sm font-bold text-on-surface pt-2">$240.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Lookbook Overlap Component -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-[1400px] mx-auto px-8 relative flex flex-col md:flex-row items-center">
+<div class="w-full md:w-3/5 aspect-video md:aspect-[4/3] rounded-lg overflow-hidden bg-surface-variant z-10">
+<img alt="Pure Texture" class="w-full h-full object-cover" data-alt="Editorial fashion shot of high quality fabrics and clothing textures in a monochromatic neutral room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr41FivEX30WgWGSnG-jRDtf1hERAkmOg-qUsDfifrqwxd1uD472W5Cf2IsOVp26UAQ_9AOLBLJPPJkupiogVcqtK4klpcl0OM3P7ZaJdKjQy1OCA3OCgN-K_UvHiVjVxfTggGioKekEwlFrZEf1KPEBS0PVbBd1UkZvC7VJgi-cJW6njpibwquuEPbiqGDmys4cK-CaGFy-hJSinDZpras14-rpqAY0i5ZQo9BUcC2yNYGUv8Tc4loKc64SR9iYi2mlWEyr1X_nM"/>
+</div>
+<div class="w-full md:w-2/5 mt-12 md:mt-0 md:-ml-14 bg-surface-container-highest p-12 md:p-20 rounded-lg z-20">
+<span class="text-[0.6875rem] uppercase tracking-[0.3em] text-on-surface-variant block mb-6">The Philosophy</span>
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-on-surface mb-8 leading-snug">Sustainability in Every Stitch.</h2>
+<p class="text-on-surface-variant leading-relaxed mb-10">
+                        We believe in pieces that last decades, not seasons. Our archive is curated with organic materials and ethical manufacturing at its core.
+                    </p>
+<a class="inline-block text-sm font-bold border-b-2 border-primary pb-1 uppercase tracking-widest text-on-surface hover:text-primary transition-colors" href="#">Our Impact</a>
+</div>
+</div>
+</section>
+<!-- Newsletter Bar -->
+<section class="bg-surface py-24 border-t border-outline-variant/10">
+<div class="max-w-2xl mx-auto px-8 text-center">
+<h3 class="text-2xl font-bold tracking-tight mb-4">Join the Archive</h3>
+<p class="text-on-surface-variant mb-10 text-sm tracking-wide">Early access to new collections and sustainable living insights.</p>
+<form class="flex flex-col sm:flex-row gap-4" onsubmit="event.preventDefault()">
+<input class="flex-1 bg-surface-container-low border-none focus:ring-1 focus:ring-primary/30 rounded-lg px-6 py-4 text-sm placeholder:text-on-surface-variant/50" placeholder="Your email address" type="email"/>
+<button class="bg-on-surface text-surface py-4 px-10 rounded-lg text-sm font-bold uppercase tracking-widest hover:opacity-90 transition-opacity" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer (From Shared Components JSON) -->
+<footer class="w-full pt-24 pb-12 bg-slate-100 dark:bg-slate-900 flex flex-col items-center gap-12 px-8 text-center">
+<div class="text-lg font-bold tracking-widest text-slate-800 dark:text-slate-100 font-inter">PURE</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Shop All</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">New Arrivals</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">About</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Privacy</a>
+<a class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">Terms</a>
+</div>
+<div class="flex gap-6 mt-4">
+<a class="text-slate-400 hover:text-on-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</a>
+<a class="text-slate-400 hover:text-on-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="language">language</span>
+</a>
+<a class="text-slate-400 hover:text-on-surface transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
+</a>
+</div>
+<p class="text-[0.6875rem] uppercase tracking-widest font-inter text-slate-500 dark:text-slate-400 mt-8 opacity-70">
+            © 2024 PURE. Curated for the Ethereal Archive.
+        </p>
+</footer>
+</body></html>

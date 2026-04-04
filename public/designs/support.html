@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Support Center | PURE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-highest": "#d9e4ea",
+                        "on-secondary-fixed": "#3d3f44",
+                        "surface-variant": "#d9e4ea",
+                        "on-primary": "#f6f7ff",
+                        "on-surface": "#2a3439",
+                        "tertiary-fixed-dim": "#cecfef",
+                        "surface-container": "#e8eff3",
+                        "on-secondary-container": "#4f5257",
+                        "inverse-on-surface": "#9a9d9f",
+                        "tertiary-container": "#dcddfe",
+                        "secondary-fixed": "#e1e2e9",
+                        "surface-container-low": "#f0f4f7",
+                        "tertiary": "#5b5d78",
+                        "on-tertiary-container": "#4c4e69",
+                        "background": "#f7f9fb",
+                        "surface": "#f7f9fb",
+                        "surface-container-high": "#e1e9ee",
+                        "secondary-fixed-dim": "#d3d4da",
+                        "on-secondary-fixed-variant": "#595b61",
+                        "secondary": "#5d5f64",
+                        "outline-variant": "#a9b4b9",
+                        "secondary-dim": "#515358",
+                        "outline": "#717c82",
+                        "error": "#9f403d",
+                        "primary-fixed": "#d5e3fd",
+                        "on-surface-variant": "#566166",
+                        "primary-fixed-dim": "#c7d5ee",
+                        "on-primary-fixed-variant": "#4e5c71",
+                        "on-error": "#fff7f6",
+                        "surface-bright": "#f7f9fb",
+                        "primary-container": "#d5e3fd",
+                        "error-container": "#fe8983",
+                        "on-tertiary": "#fbf8ff",
+                        "on-primary-fixed": "#324054",
+                        "surface-tint": "#515f74",
+                        "secondary-container": "#e1e2e9",
+                        "on-secondary": "#f8f8ff",
+                        "tertiary-fixed": "#dcddfe",
+                        "on-tertiary-fixed": "#393c55",
+                        "on-tertiary-fixed-variant": "#565873",
+                        "tertiary-dim": "#4f516c",
+                        "error-dim": "#4e0309",
+                        "surface-dim": "#cfdce3",
+                        "primary-dim": "#455368",
+                        "on-primary-container": "#455367",
+                        "primary": "#515f74",
+                        "on-background": "#2a3439",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#752121",
+                        "inverse-primary": "#d5e3fd",
+                        "inverse-surface": "#0b0f10"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { display: none; }
+        body { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl tonal-shift bg-slate-100/50 dark:bg-slate-800/50 flex items-center justify-between px-8 py-6 max-w-none w-full">
+<div class="flex items-center gap-4">
+<button class="scale-95 active:opacity-80 transition-all text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="text-2xl font-light tracking-[0.2em] text-slate-800 dark:text-slate-100 font-inter">PURE</div>
+<div class="flex items-center gap-4">
+<button class="scale-95 active:opacity-80 transition-all text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-screen-md mx-auto">
+<!-- Support Hero -->
+<section class="text-center mb-16">
+<h1 class="text-4xl md:text-5xl font-light tracking-tight text-on-background mb-8 leading-tight">How can we help?</h1>
+<div class="relative w-full group">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none text-outline">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="w-full py-5 pl-14 pr-6 bg-surface-container-low border-none rounded-xl focus:ring-0 focus:bg-surface-container-lowest transition-all duration-300 text-on-surface placeholder:text-outline/60 text-base shadow-sm" placeholder="Search for topics..." type="text"/>
+</div>
+</section>
+<!-- Category Navigation -->
+<section class="mb-16 -mx-6 px-6 overflow-x-auto flex gap-3 no-scrollbar">
+<button class="px-6 py-2.5 rounded-full bg-primary text-on-primary text-xs font-medium tracking-widest uppercase transition-all whitespace-nowrap">Shipping</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-medium tracking-widest uppercase hover:bg-surface-container-highest transition-all whitespace-nowrap">Returns</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-medium tracking-widest uppercase hover:bg-surface-container-highest transition-all whitespace-nowrap">Sizing</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-medium tracking-widest uppercase hover:bg-surface-container-highest transition-all whitespace-nowrap">Care</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-medium tracking-widest uppercase hover:bg-surface-container-highest transition-all whitespace-nowrap">Archive</button>
+</section>
+<!-- FAQ List -->
+<section class="space-y-4 mb-24">
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high group">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="text-lg font-medium text-[#334155] tracking-tight">What is your return policy?</h3>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<p class="mt-4 text-sm leading-relaxed text-on-surface-variant/80 font-inter">We offer free returns within 30 days for all unworn and unwashed items in their original packaging. Simply initiate the process through our online portal.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high group">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="text-lg font-medium text-[#334155] tracking-tight">How do I track my order?</h3>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<p class="mt-4 text-sm leading-relaxed text-on-surface-variant/80 font-inter">Once your order ships, you will receive an email with a tracking number and a link to follow its progress in real-time.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high group">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="text-lg font-medium text-[#334155] tracking-tight">Do you ship internationally?</h3>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<p class="mt-4 text-sm leading-relaxed text-on-surface-variant/80 font-inter">Yes, PURE archives are available worldwide. Shipping times and costs vary depending on the destination region.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high group">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="text-lg font-medium text-[#334155] tracking-tight">How should I care for my garments?</h3>
+<span class="material-symbols-outlined text-outline group-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<p class="mt-4 text-sm leading-relaxed text-on-surface-variant/80 font-inter">We recommend gentle cold wash and air drying for most pieces to preserve the integrity of the ethereal fibers and artisanal construction.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high group">
+<div class="flex justify-between items-center cursor-pointer">
+<h3 class="text-lg font-medium text-[#334155] tracking-tight">Can I change my delivery address?</h3>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">expand_more</span>
+</div>
+<p class="mt-4 text-sm leading-relaxed text-on-surface-variant/80 font-inter">Address changes can be made within 2 hours of placing your order. Please contact our support team immediately for assistance.</p>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="bg-surface-container p-10 rounded-xl text-center">
+<h2 class="text-2xl font-light tracking-tight text-on-background mb-6">Still need assistance?</h2>
+<button class="bg-[#334155] text-white px-10 py-4 rounded-xl text-sm font-medium tracking-widest uppercase hover:opacity-90 transition-all active:scale-95">
+                Contact Us
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-slate-100 dark:bg-slate-950 tonal-layering-no-borders flat flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full space-y-8 md:space-y-0">
+<div class="flex flex-col items-center md:items-start space-y-4">
+<div class="text-lg font-light tracking-widest text-slate-800 dark:text-slate-200">PURE</div>
+<p class="text-[0.6875rem] uppercase tracking-[0.15em] font-inter text-slate-600 dark:text-slate-400">© 2024 PURE. THE ETHEREAL ARCHIVE.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-[0.6875rem] uppercase tracking-[0.15em] font-inter text-slate-500 dark:text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-all" href="#">Support</a>
+<a class="text-[0.6875rem] uppercase tracking-[0.15em] font-inter text-slate-500 dark:text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-all" href="#">Privacy</a>
+<a class="text-[0.6875rem] uppercase tracking-[0.15em] font-inter text-slate-500 dark:text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-all" href="#">Terms</a>
+<a class="text-[0.6875rem] uppercase tracking-[0.15em] font-inter text-slate-500 dark:text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition-all" href="#">Archive</a>
+</div>
+<div class="flex gap-6">
+<button class="opacity-100 hover:opacity-70 transition-opacity text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">mail</span>
+</button>
+<button class="opacity-100 hover:opacity-70 transition-opacity text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">public</span>
+</button>
+</div>
+</footer>
+</body></html>

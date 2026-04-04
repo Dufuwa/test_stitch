@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f7f9fb",
+              "tertiary": "#5b5d78",
+              "primary-container": "#d5e3fd",
+              "surface-container-highest": "#d9e4ea",
+              "secondary-container": "#e1e2e9",
+              "on-secondary-fixed-variant": "#595b61",
+              "outline": "#717c82",
+              "surface-container-low": "#f0f4f7",
+              "on-surface": "#2a3439",
+              "on-secondary": "#f8f8ff",
+              "inverse-surface": "#0b0f10",
+              "error-dim": "#4e0309",
+              "on-tertiary": "#fbf8ff",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e1e9ee",
+              "on-surface-variant": "#566166",
+              "surface-tint": "#515f74",
+              "on-error-container": "#752121",
+              "surface-variant": "#d9e4ea",
+              "primary-fixed-dim": "#c7d5ee",
+              "on-secondary-container": "#4f5257",
+              "on-primary-fixed": "#324054",
+              "error": "#9f403d",
+              "on-primary": "#f6f7ff",
+              "on-tertiary-fixed": "#393c55",
+              "tertiary-fixed": "#dcddfe",
+              "surface": "#f7f9fb",
+              "outline-variant": "#a9b4b9",
+              "secondary-fixed": "#e1e2e9",
+              "on-tertiary-fixed-variant": "#565873",
+              "surface-dim": "#cfdce3",
+              "background": "#f7f9fb",
+              "secondary-dim": "#515358",
+              "secondary-fixed-dim": "#d3d4da",
+              "on-background": "#2a3439",
+              "tertiary-dim": "#4f516c",
+              "inverse-primary": "#d5e3fd",
+              "tertiary-fixed-dim": "#cecfef",
+              "primary-fixed": "#d5e3fd",
+              "surface-container": "#e8eff3",
+              "on-tertiary-container": "#4c4e69",
+              "secondary": "#5d5f64",
+              "inverse-on-surface": "#9a9d9f",
+              "tertiary-container": "#dcddfe",
+              "error-container": "#fe8983",
+              "primary": "#515f74",
+              "primary-dim": "#455368",
+              "on-secondary-fixed": "#3d3f44",
+              "on-error": "#fff7f6",
+              "on-primary-container": "#455367",
+              "on-primary-fixed-variant": "#4e5c71"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+        .ethereal-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ghost-border:focus-within {
+            outline: 1px solid rgba(81, 95, 116, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 ethereal-blur text-slate-600 flex items-center justify-between px-8 py-6 w-full no-border tonal-shift">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity duration-300 ease-in-out">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="text-2xl font-light tracking-[0.2em] text-slate-800 font-inter tracking-tight">PURE</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity duration-300 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-40 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Title Section -->
+<section class="text-center mb-24">
+<h2 class="text-[3.5rem] md:text-[4.5rem] font-light text-primary leading-tight tracking-tight mb-8">Contact Us</h2>
+<div class="w-12 h-[1px] bg-primary/20 mx-auto"></div>
+</section>
+<!-- Content Grid: Asymmetric Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-20 items-start">
+<!-- Contact Information Side -->
+<div class="lg:col-span-5 space-y-16">
+<div class="space-y-6">
+<p class="text-body-md text-on-surface-variant leading-relaxed max-w-md">
+                        Our team is here to assist with any questions about our collection or your order. 
+                        We value the dialogue between creator and curator.
+                    </p>
+</div>
+<div class="space-y-10">
+<div>
+<span class="text-[0.6875rem] tracking-[0.1em] uppercase text-outline mb-2 block font-medium">Email</span>
+<a class="text-xl font-light text-on-surface hover:text-primary transition-colors duration-300" href="mailto:care@pure.com">care@pure.com</a>
+</div>
+<div>
+<span class="text-[0.6875rem] tracking-[0.1em] uppercase text-outline mb-2 block font-medium">Hours</span>
+<p class="text-xl font-light text-on-surface">Mon - Fri, 9am - 6pm EST</p>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="pt-12 hidden lg:block">
+<div class="w-full aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden grayscale contrast-[1.1]">
+<img alt="Minimalist studio space" class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="Minimalist bright artist studio with soft natural light, white walls, and a single sculptural chair in a clean architectural setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0aIOwhgDCRB4wtNtoDGPPGWN2ygsrNF1ezZglZ-5L7KPzjzoJ6aquNgIkYTkRJPurLqEsupfPFDgleF1gpFjKeVB70-flqnQfEEfC9ZiLbuJL6Uoi2sUqptQQF8UyvJSI76eciqwUAYi084OfI4Lr-0aryFTecxfjv8wgau_9ljYk6_Vn-z0g62u9Sp32PyrrskfaZU3AvCfwYZv1mtaXcCqe0C4IdlYZGjnD728JZcQIhiH7e8YrbaCrZYUt0CqZ6munj59FCM8"/>
+</div>
+</div>
+</div>
+<!-- Contact Form Side -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg p-0 md:p-12 lg:p-0">
+<form class="space-y-8 max-w-2xl mx-auto lg:mx-0">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2 group">
+<label class="text-[0.6875rem] tracking-[0.05em] uppercase text-outline px-1">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-0 focus:bg-white transition-all duration-300 ghost-border text-on-surface placeholder:text-outline/40" placeholder="Elias Thorne" type="text"/>
+</div>
+<div class="space-y-2 group">
+<label class="text-[0.6875rem] tracking-[0.05em] uppercase text-outline px-1">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-0 focus:bg-white transition-all duration-300 ghost-border text-on-surface placeholder:text-outline/40" placeholder="elias@archive.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2 group">
+<label class="text-[0.6875rem] tracking-[0.05em] uppercase text-outline px-1">Subject</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-0 focus:bg-white transition-all duration-300 ghost-border text-on-surface placeholder:text-outline/40" placeholder="Regarding my recent order" type="text"/>
+</div>
+<div class="space-y-2 group">
+<label class="text-[0.6875rem] tracking-[0.05em] uppercase text-outline px-1">Message</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-0 focus:bg-white transition-all duration-300 ghost-border text-on-surface placeholder:text-outline/40 resize-none" placeholder="How can we assist you?" rows="6"></textarea>
+</div>
+<button class="w-full bg-primary py-5 rounded-lg text-on-primary font-medium tracking-wide hover:bg-primary-dim transition-all duration-500 shadow-sm active:scale-[0.99]" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-slate-100 flex flex-col items-center px-12 py-24 gap-16 w-full tonal-layering using-surface-container-low">
+<!-- Newsletter Section -->
+<div class="max-w-xl w-full text-center space-y-8">
+<h3 class="text-xl font-light tracking-tight text-on-surface">Join The Archive</h3>
+<div class="flex items-center bg-white rounded-lg p-1 pr-1 group focus-within:ring-1 focus-within:ring-primary/20 transition-all">
+<input class="flex-grow bg-transparent border-none focus:ring-0 px-6 py-3 text-sm placeholder:text-outline/40" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg text-xs font-medium uppercase tracking-widest hover:bg-primary-dim transition-colors">Subscribe</button>
+</div>
+</div>
+<!-- Links and Copyright -->
+<div class="w-full flex flex-col md:flex-row justify-between items-center gap-8 pt-12 border-t border-slate-200/50">
+<p class="label-sm tracking-[0.05em] uppercase text-slate-500">© 2024 PURE. THE ETHEREAL ARCHIVE.</p>
+<div class="flex gap-10">
+<a class="label-sm tracking-[0.05em] uppercase text-slate-500 hover:text-slate-800 transition-colors" href="#">Newsletter</a>
+<a class="label-sm tracking-[0.05em] uppercase text-slate-500 hover:text-slate-800 transition-colors" href="#">Instagram</a>
+<a class="label-sm tracking-[0.05em] uppercase text-slate-500 hover:text-slate-800 transition-colors" href="#">Archive</a>
+<a class="label-sm tracking-[0.05em] uppercase text-slate-500 hover:text-slate-800 transition-colors underline underline-offset-4" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>
